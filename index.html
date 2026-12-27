@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#141835">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'none'; base-uri 'none'; img-src 'self' data:; form-action 'none'">
+<title>PulseTie · Trigger alignment</title>
+<link rel="icon" href="data:,"><link rel="stylesheet" href="./style.css">
+<script type="module" src="./app.mjs"></script>
+</head>
+<body>
+<header><div class="line wrap">
+<svg viewBox="0 0 40 40" width="38" height="38" aria-hidden="true"><rect width="40" height="40" fill="#5445cd" rx="11"/><path d="M5 17h6V8h5v9h19M5 31h18v-9h5v9h7" fill="none" stroke="#fff" stroke-width="2.8"/></svg>
+<b class="brand">PulseTie</b><span id="by"></span><button id="lang"></button>
+</div></header>
+<main class="wrap">
+<div class="line tools">
+<label for="dataset" id="source"></label><select id="dataset"></select>
+<button id="edit" class="primary"></button><button id="save"></button>
+</div>
+<div id="busy" role="status"></div>
+<div id="work" hidden>
+<div class="columns">
+<section class="scope">
+<div class="line"><span id="kind" class="mono"></span><span class="light" id="status"></span></div>
+<h1 id="title"></h1>
+<p id="lead"></p>
+<div id="plot"></div>
+<div class="line nav">
+<button id="prev" aria-label="Previous">←</button>
+<label for="choice" id="which"></label><select id="choice"></select>
+<button id="next" aria-label="Next">→</button>
+</div>
+<div id="legend"></div>
+</section>
+<section class="card projection">
+<div class="mono" id="event"></div>
+<h2 id="ranges"></h2>
+<div id="bands" tabindex="0"></div>
+<div class="summary" id="model"></div>
+<details class="exact"><summary id="exactTitle"></summary><div id="exact"></div></details><p id="caveat"></p>
+</section>
+</div>
+<div class="bottom">
+<section class="card">
+<h2 id="check"></h2>
+<p id="question"></p><div id="answers" class="line"></div>
+<p id="answer" role="status"></p>
+</section>
+<section class="card">
+<h2 id="export"></h2>
+<p id="info"></p>
+<div class="line actions"><button id="report" class="primary"></button><button id="csv"></button></div>
+</section>
+</div>
+<details><summary id="tableTitle"></summary><div class="table" tabindex="0" id="pairs"></div></details>
+</div>
+<details><summary id="help"></summary><div id="manual"></div></details>
+<footer><span id="local"></span> · <a href="./LICENSE" download>MIT</a></footer>
+</main>
+<dialog aria-labelledby="modal">
+<div class="line"><h2 id="modal"></h2><button id="close"></button></div>
+<p id="instructions"></p>
+<details id="importer"><summary id="paste"></summary>
+<div class="two"><label>A (µs)<textarea id="left" rows="4" spellcheck="false"></textarea></label>
+<label>B (µs)<textarea id="right" rows="4" spellcheck="false"></textarea></label></div>
+<button id="replace"></button></details>
+<label id="dataLabel" for="data"></label>
+<textarea id="data" spellcheck="false" rows="11"></textarea>
+<label for="query" id="queryLabel"></label>
+<input type="number" inputmode="numeric" id="query" min="0" max="86400000000">
+<div role="alert" id="error"></div>
+<button id="run" class="primary"></button>
+</dialog>
+</body>
+</html>
