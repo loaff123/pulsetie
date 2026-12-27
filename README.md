@@ -1,6 +1,6 @@
 # PulseTie
 
-[简体中文](#简体中文)
+[Open PulseTie](https://loaff123.github.io/pulsetie/) · [简体中文](#简体中文)
 
 Eight links line up in the opening example. Switch patterns and all eight change. An event at 1.83 s on clock A could land near 0.775 s or 1.975 s on clock B. Averaging those answers would put it in an impossible gap.
 
