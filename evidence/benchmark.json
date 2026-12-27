@@ -1,0 +1,7272 @@
+{
+  "summary": {
+    "seed": 193103,
+    "all": {
+      "cases": 180,
+      "truePairs": 3644,
+      "ambiguous": 60,
+      "maxCount": 3644,
+      "betterThanTwo": 41,
+      "overfit": 0,
+      "index": {
+        "returned": 487,
+        "right": 290,
+        "medianMs": 0.014070999999972855,
+        "maxMs": 0.9343580000000316
+      },
+      "nearest": {
+        "returned": 16,
+        "right": 13,
+        "medianMs": 0.008247499999981756,
+        "maxMs": 2.4920339999999896
+      },
+      "twoPoint": {
+        "returned": 3588,
+        "right": 2520,
+        "medianMs": 0.29480399999995655,
+        "maxMs": 13.156564999999993
+      },
+      "centred": {
+        "returned": 3588,
+        "right": 3588,
+        "medianMs": 0.29480399999995655,
+        "maxMs": 13.156564999999993
+      },
+      "exact": {
+        "returned": 2559,
+        "right": 2559,
+        "medianMs": 1.7119635000000102,
+        "maxMs": 50.12309099999999
+      }
+    },
+    "periodic": {
+      "cases": 60,
+      "truePairs": 1085,
+      "ambiguous": 60,
+      "maxCount": 1085,
+      "betterThanTwo": 13,
+      "overfit": 0,
+      "index": {
+        "returned": 172,
+        "right": 0,
+        "medianMs": 0.012209000000041215,
+        "maxMs": 0.9343580000000316
+      },
+      "nearest": {
+        "returned": 13,
+        "right": 13,
+        "medianMs": 0.008322500000076616,
+        "maxMs": 2.4920339999999896
+      },
+      "twoPoint": {
+        "returned": 1068,
+        "right": 0,
+        "medianMs": 0.5766434999999888,
+        "maxMs": 12.464944
+      },
+      "centred": {
+        "returned": 1068,
+        "right": 1068,
+        "medianMs": 0.5766434999999888,
+        "maxMs": 12.464944
+      },
+      "exact": {
+        "returned": 0,
+        "right": 0,
+        "medianMs": 2.652604999999994,
+        "maxMs": 19.421912
+      }
+    },
+    "irregular": {
+      "cases": 120,
+      "truePairs": 2559,
+      "ambiguous": 0,
+      "maxCount": 2559,
+      "betterThanTwo": 28,
+      "overfit": 0,
+      "index": {
+        "returned": 315,
+        "right": 290,
+        "medianMs": 0.014487000000002581,
+        "maxMs": 0.4753359999999702
+      },
+      "nearest": {
+        "returned": 3,
+        "right": 0,
+        "medianMs": 0.008247499999981756,
+        "maxMs": 0.3350149999999985
+      },
+      "twoPoint": {
+        "returned": 2520,
+        "right": 2520,
+        "medianMs": 0.22975050000002284,
+        "maxMs": 13.156564999999993
+      },
+      "centred": {
+        "returned": 2520,
+        "right": 2520,
+        "medianMs": 0.22975050000002284,
+        "maxMs": 13.156564999999993
+      },
+      "exact": {
+        "returned": 2559,
+        "right": 2559,
+        "medianMs": 1.4274404999999888,
+        "maxMs": 50.12309099999999
+      }
+    },
+    "pipe": {
+      "index": {
+        "count": 36,
+        "right": 36,
+        "ms": 0.3503680000000031
+      },
+      "nearest": {
+        "count": 1,
+        "right": 0,
+        "ms": 0.4598630000000412
+      },
+      "twoPoint": {
+        "count": 83,
+        "right": 83,
+        "ms": 22.629993000000013
+      },
+      "centred": {
+        "count": 83,
+        "right": 83,
+        "ms": 22.629993000000013
+      },
+      "exact": {
+        "count": 83,
+        "right": 83,
+        "ms": 68.40793000000008,
+        "score": 83,
+        "patterns": 1
+      }
+    },
+    "observedInRange": true,
+    "stress": [
+      {
+        "size": 1000,
+        "shifted": false,
+        "ms": 364.49682600000006,
+        "generalMs": null,
+        "score": 1000,
+        "candidates": 1000
+      },
+      {
+        "size": 1000,
+        "shifted": true,
+        "ms": 370.83810399999993,
+        "generalMs": 2376.055566,
+        "score": 999,
+        "candidates": 1000
+      },
+      {
+        "size": 2000,
+        "shifted": false,
+        "ms": 1210.122847,
+        "generalMs": null,
+        "score": 2000,
+        "candidates": 2000
+      },
+      {
+        "size": 2000,
+        "shifted": true,
+        "ms": 1014.4465200000004,
+        "generalMs": null,
+        "score": 1999,
+        "candidates": 2000
+      }
+    ],
+    "peakKiB": 122244
+  },
+  "rows": [
+    {
+      "periodic": true,
+      "truth": 14,
+      "index": {
+        "count": 5,
+        "right": 0,
+        "ms": 0.42488999999999777
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.059619999999998896
+      },
+      "twoPoint": {
+        "count": 14,
+        "right": 0,
+        "ms": 12.464944
+      },
+      "centred": {
+        "count": 14,
+        "right": 14,
+        "ms": 12.464944
+      },
+      "exact": {
+        "count": 0,
+        "right": 0,
+        "ms": 19.421912,
+        "score": 14,
+        "patterns": 5
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 23,
+      "index": {
+        "count": 1,
+        "right": 1,
+        "ms": 0.04239300000000412
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.030225999999998976
+      },
+      "twoPoint": {
+        "count": 23,
+        "right": 23,
+        "ms": 13.156564999999993
+      },
+      "centred": {
+        "count": 23,
+        "right": 23,
+        "ms": 13.156564999999993
+      },
+      "exact": {
+        "count": 23,
+        "right": 23,
+        "ms": 8.617498999999995,
+        "score": 23,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 24,
+      "index": {
+        "count": 2,
+        "right": 2,
+        "ms": 0.2017139999999955
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.15888999999999953
+      },
+      "twoPoint": {
+        "count": 24,
+        "right": 24,
+        "ms": 6.323524000000006
+      },
+      "centred": {
+        "count": 24,
+        "right": 24,
+        "ms": 6.323524000000006
+      },
+      "exact": {
+        "count": 24,
+        "right": 24,
+        "ms": 8.820475000000002,
+        "score": 24,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": true,
+      "truth": 19,
+      "index": {
+        "count": 6,
+        "right": 0,
+        "ms": 0.03503200000000106
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.023476000000002273
+      },
+      "twoPoint": {
+        "count": 17,
+        "right": 0,
+        "ms": 0.5887369999999947
+      },
+      "centred": {
+        "count": 17,
+        "right": 17,
+        "ms": 0.5887369999999947
+      },
+      "exact": {
+        "count": 0,
+        "right": 0,
+        "ms": 11.252438000000012,
+        "score": 19,
+        "patterns": 5
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 25,
+      "index": {
+        "count": 1,
+        "right": 1,
+        "ms": 0.040891999999999484
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.03192799999999352
+      },
+      "twoPoint": {
+        "count": 23,
+        "right": 23,
+        "ms": 0.314423000000005
+      },
+      "centred": {
+        "count": 23,
+        "right": 23,
+        "ms": 0.314423000000005
+      },
+      "exact": {
+        "count": 25,
+        "right": 25,
+        "ms": 14.676013999999995,
+        "score": 25,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 24,
+      "index": {
+        "count": 1,
+        "right": 0,
+        "ms": 0.027892000000008466
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.016164000000003398
+      },
+      "twoPoint": {
+        "count": 24,
+        "right": 24,
+        "ms": 0.6575610000000154
+      },
+      "centred": {
+        "count": 24,
+        "right": 24,
+        "ms": 0.6575610000000154
+      },
+      "exact": {
+        "count": 24,
+        "right": 24,
+        "ms": 2.5723140000000058,
+        "score": 24,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": true,
+      "truth": 13,
+      "index": {
+        "count": 4,
+        "right": 0,
+        "ms": 0.0427840000000117
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.011977999999999156
+      },
+      "twoPoint": {
+        "count": 13,
+        "right": 0,
+        "ms": 1.2252149999999915
+      },
+      "centred": {
+        "count": 13,
+        "right": 13,
+        "ms": 1.2252149999999915
+      },
+      "exact": {
+        "count": 0,
+        "right": 0,
+        "ms": 4.396912000000015,
+        "score": 13,
+        "patterns": 5
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 20,
+      "index": {
+        "count": 1,
+        "right": 0,
+        "ms": 0.02516800000000785
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.016724999999979673
+      },
+      "twoPoint": {
+        "count": 20,
+        "right": 20,
+        "ms": 1.322341999999992
+      },
+      "centred": {
+        "count": 20,
+        "right": 20,
+        "ms": 1.322341999999992
+      },
+      "exact": {
+        "count": 20,
+        "right": 20,
+        "ms": 6.441051000000016,
+        "score": 20,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 28,
+      "index": {
+        "count": 8,
+        "right": 8,
+        "ms": 0.029743999999993775
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.011617000000001099
+      },
+      "twoPoint": {
+        "count": 28,
+        "right": 28,
+        "ms": 0.4874140000000011
+      },
+      "centred": {
+        "count": 28,
+        "right": 28,
+        "ms": 0.4874140000000011
+      },
+      "exact": {
+        "count": 28,
+        "right": 28,
+        "ms": 2.791133000000002,
+        "score": 28,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": true,
+      "truth": 17,
+      "index": {
+        "count": 1,
+        "right": 0,
+        "ms": 0.021321999999997843
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.015112999999985277
+      },
+      "twoPoint": {
+        "count": 16,
+        "right": 0,
+        "ms": 1.914192000000014
+      },
+      "centred": {
+        "count": 16,
+        "right": 16,
+        "ms": 1.914192000000014
+      },
+      "exact": {
+        "count": 0,
+        "right": 0,
+        "ms": 11.449063999999993,
+        "score": 17,
+        "patterns": 5
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 25,
+      "index": {
+        "count": 3,
+        "right": 3,
+        "ms": 0.020039999999994507
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.010245999999995092
+      },
+      "twoPoint": {
+        "count": 25,
+        "right": 25,
+        "ms": 0.29373200000000566
+      },
+      "centred": {
+        "count": 25,
+        "right": 25,
+        "ms": 0.29373200000000566
+      },
+      "exact": {
+        "count": 25,
+        "right": 25,
+        "ms": 6.1606179999999995,
+        "score": 25,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 22,
+      "index": {
+        "count": 1,
+        "right": 1,
+        "ms": 0.0171060000000125
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.009204000000011092
+      },
+      "twoPoint": {
+        "count": 22,
+        "right": 22,
+        "ms": 0.23339200000000915
+      },
+      "centred": {
+        "count": 22,
+        "right": 22,
+        "ms": 0.23339200000000915
+      },
+      "exact": {
+        "count": 22,
+        "right": 22,
+        "ms": 11.838790000000017,
+        "score": 22,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": true,
+      "truth": 13,
+      "index": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.010505000000023301
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.011968000000024404
+      },
+      "twoPoint": {
+        "count": 12,
+        "right": 0,
+        "ms": 0.2783589999999947
+      },
+      "centred": {
+        "count": 12,
+        "right": 12,
+        "ms": 0.2783589999999947
+      },
+      "exact": {
+        "count": 0,
+        "right": 0,
+        "ms": 1.2000269999999773,
+        "score": 13,
+        "patterns": 5
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 22,
+      "index": {
+        "count": 1,
+        "right": 1,
+        "ms": 0.011477000000013504
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.007241000000021813
+      },
+      "twoPoint": {
+        "count": 22,
+        "right": 22,
+        "ms": 0.14628999999999337
+      },
+      "centred": {
+        "count": 22,
+        "right": 22,
+        "ms": 0.14628999999999337
+      },
+      "exact": {
+        "count": 22,
+        "right": 22,
+        "ms": 1.1543479999999988,
+        "score": 22,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 24,
+      "index": {
+        "count": 1,
+        "right": 0,
+        "ms": 0.014831999999984191
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.008904000000001133
+      },
+      "twoPoint": {
+        "count": 22,
+        "right": 22,
+        "ms": 0.8048019999999951
+      },
+      "centred": {
+        "count": 22,
+        "right": 22,
+        "ms": 0.8048019999999951
+      },
+      "exact": {
+        "count": 24,
+        "right": 24,
+        "ms": 1.7089640000000088,
+        "score": 24,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": true,
+      "truth": 16,
+      "index": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.0012920000000065102
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.010716000000002168
+      },
+      "twoPoint": {
+        "count": 16,
+        "right": 0,
+        "ms": 0.4214240000000018
+      },
+      "centred": {
+        "count": 16,
+        "right": 16,
+        "ms": 0.4214240000000018
+      },
+      "exact": {
+        "count": 0,
+        "right": 0,
+        "ms": 7.270711000000006,
+        "score": 16,
+        "patterns": 5
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 28,
+      "index": {
+        "count": 1,
+        "right": 1,
+        "ms": 0.017656000000016547
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.010805999999973892
+      },
+      "twoPoint": {
+        "count": 28,
+        "right": 28,
+        "ms": 0.627555000000001
+      },
+      "centred": {
+        "count": 28,
+        "right": 28,
+        "ms": 0.627555000000001
+      },
+      "exact": {
+        "count": 28,
+        "right": 28,
+        "ms": 2.232943000000006,
+        "score": 28,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 22,
+      "index": {
+        "count": 1,
+        "right": 0,
+        "ms": 0.014481999999986783
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.009153999999995222
+      },
+      "twoPoint": {
+        "count": 22,
+        "right": 22,
+        "ms": 11.130544999999984
+      },
+      "centred": {
+        "count": 22,
+        "right": 22,
+        "ms": 11.130544999999984
+      },
+      "exact": {
+        "count": 22,
+        "right": 22,
+        "ms": 2.8549090000000206,
+        "score": 22,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": true,
+      "truth": 16,
+      "index": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.0019520000000170512
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.013110000000011723
+      },
+      "twoPoint": {
+        "count": 16,
+        "right": 0,
+        "ms": 0.47018799999997896
+      },
+      "centred": {
+        "count": 16,
+        "right": 16,
+        "ms": 0.47018799999997896
+      },
+      "exact": {
+        "count": 0,
+        "right": 0,
+        "ms": 1.4560529999999972,
+        "score": 16,
+        "patterns": 5
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 16,
+      "index": {
+        "count": 1,
+        "right": 1,
+        "ms": 0.01457200000001535
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.00686999999999216
+      },
+      "twoPoint": {
+        "count": 16,
+        "right": 16,
+        "ms": 6.048588999999993
+      },
+      "centred": {
+        "count": 16,
+        "right": 16,
+        "ms": 6.048588999999993
+      },
+      "exact": {
+        "count": 16,
+        "right": 16,
+        "ms": 50.12309099999999,
+        "score": 16,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 22,
+      "index": {
+        "count": 3,
+        "right": 3,
+        "ms": 0.01930899999996427
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.008752999999956046
+      },
+      "twoPoint": {
+        "count": 21,
+        "right": 21,
+        "ms": 0.2610230000000229
+      },
+      "centred": {
+        "count": 21,
+        "right": 21,
+        "ms": 0.2610230000000229
+      },
+      "exact": {
+        "count": 22,
+        "right": 22,
+        "ms": 2.993489000000011,
+        "score": 22,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": true,
+      "truth": 22,
+      "index": {
+        "count": 2,
+        "right": 0,
+        "ms": 0.019228999999995722
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.00959499999999025
+      },
+      "twoPoint": {
+        "count": 20,
+        "right": 0,
+        "ms": 1.6386580000000208
+      },
+      "centred": {
+        "count": 20,
+        "right": 20,
+        "ms": 1.6386580000000208
+      },
+      "exact": {
+        "count": 0,
+        "right": 0,
+        "ms": 4.586557999999968,
+        "score": 22,
+        "patterns": 5
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 29,
+      "index": {
+        "count": 1,
+        "right": 0,
+        "ms": 0.01966000000004442
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.010216000000013992
+      },
+      "twoPoint": {
+        "count": 29,
+        "right": 29,
+        "ms": 0.8276470000000131
+      },
+      "centred": {
+        "count": 29,
+        "right": 29,
+        "ms": 0.8276470000000131
+      },
+      "exact": {
+        "count": 29,
+        "right": 29,
+        "ms": 4.172934999999995,
+        "score": 29,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 19,
+      "index": {
+        "count": 2,
+        "right": 2,
+        "ms": 0.018458000000009633
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.007731999999975869
+      },
+      "twoPoint": {
+        "count": 19,
+        "right": 19,
+        "ms": 0.14978600000000597
+      },
+      "centred": {
+        "count": 19,
+        "right": 19,
+        "ms": 0.14978600000000597
+      },
+      "exact": {
+        "count": 19,
+        "right": 19,
+        "ms": 0.8296699999999646,
+        "score": 19,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": true,
+      "truth": 22,
+      "index": {
+        "count": 3,
+        "right": 0,
+        "ms": 0.11892999999997755
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.028724000000011074
+      },
+      "twoPoint": {
+        "count": 21,
+        "right": 0,
+        "ms": 2.2852120000000014
+      },
+      "centred": {
+        "count": 21,
+        "right": 21,
+        "ms": 2.2852120000000014
+      },
+      "exact": {
+        "count": 0,
+        "right": 0,
+        "ms": 4.280277000000012,
+        "score": 22,
+        "patterns": 5
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 16,
+      "index": {
+        "count": 5,
+        "right": 5,
+        "ms": 0.017366999999978816
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.006979999999998654
+      },
+      "twoPoint": {
+        "count": 16,
+        "right": 16,
+        "ms": 0.10332599999998138
+      },
+      "centred": {
+        "count": 16,
+        "right": 16,
+        "ms": 0.10332599999998138
+      },
+      "exact": {
+        "count": 16,
+        "right": 16,
+        "ms": 1.1241229999999973,
+        "score": 16,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 23,
+      "index": {
+        "count": 1,
+        "right": 0,
+        "ms": 0.017455999999981486
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.008752999999956046
+      },
+      "twoPoint": {
+        "count": 23,
+        "right": 23,
+        "ms": 0.4501280000000065
+      },
+      "centred": {
+        "count": 23,
+        "right": 23,
+        "ms": 0.4501280000000065
+      },
+      "exact": {
+        "count": 23,
+        "right": 23,
+        "ms": 1.7466309999999794,
+        "score": 23,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": true,
+      "truth": 18,
+      "index": {
+        "count": 3,
+        "right": 0,
+        "ms": 0.013570000000015625
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.007852000000013959
+      },
+      "twoPoint": {
+        "count": 18,
+        "right": 0,
+        "ms": 0.8642419999999902
+      },
+      "centred": {
+        "count": 18,
+        "right": 18,
+        "ms": 0.8642419999999902
+      },
+      "exact": {
+        "count": 0,
+        "right": 0,
+        "ms": 3.090184000000022,
+        "score": 18,
+        "patterns": 5
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 21,
+      "index": {
+        "count": 3,
+        "right": 3,
+        "ms": 0.07578399999999874
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.009885000000053878
+      },
+      "twoPoint": {
+        "count": 21,
+        "right": 21,
+        "ms": 0.17894999999998618
+      },
+      "centred": {
+        "count": 21,
+        "right": 21,
+        "ms": 0.17894999999998618
+      },
+      "exact": {
+        "count": 21,
+        "right": 21,
+        "ms": 1.4682409999999777,
+        "score": 21,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 24,
+      "index": {
+        "count": 2,
+        "right": 2,
+        "ms": 0.019469000000015058
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.015253000000029715
+      },
+      "twoPoint": {
+        "count": 24,
+        "right": 24,
+        "ms": 0.3225659999999948
+      },
+      "centred": {
+        "count": 24,
+        "right": 24,
+        "ms": 0.3225659999999948
+      },
+      "exact": {
+        "count": 24,
+        "right": 24,
+        "ms": 1.173577000000023,
+        "score": 24,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": true,
+      "truth": 14,
+      "index": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.001511999999991076
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.008633000000031643
+      },
+      "twoPoint": {
+        "count": 14,
+        "right": 0,
+        "ms": 0.2882139999999822
+      },
+      "centred": {
+        "count": 14,
+        "right": 14,
+        "ms": 0.2882139999999822
+      },
+      "exact": {
+        "count": 0,
+        "right": 0,
+        "ms": 2.7925559999999905,
+        "score": 14,
+        "patterns": 5
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 16,
+      "index": {
+        "count": 2,
+        "right": 2,
+        "ms": 0.015322999999966669
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.007601999999963027
+      },
+      "twoPoint": {
+        "count": 16,
+        "right": 16,
+        "ms": 0.084116999999992
+      },
+      "centred": {
+        "count": 16,
+        "right": 16,
+        "ms": 0.084116999999992
+      },
+      "exact": {
+        "count": 16,
+        "right": 16,
+        "ms": 2.0332129999999893,
+        "score": 16,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 14,
+      "index": {
+        "count": 1,
+        "right": 0,
+        "ms": 0.0473920000000021
+      },
+      "nearest": {
+        "count": 1,
+        "right": 0,
+        "ms": 0.028272000000015396
+      },
+      "twoPoint": {
+        "count": 12,
+        "right": 12,
+        "ms": 0.46464000000003125
+      },
+      "centred": {
+        "count": 12,
+        "right": 12,
+        "ms": 0.46464000000003125
+      },
+      "exact": {
+        "count": 14,
+        "right": 14,
+        "ms": 2.8151399999999853,
+        "score": 14,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": true,
+      "truth": 24,
+      "index": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.0015329999999948996
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.01380100000000084
+      },
+      "twoPoint": {
+        "count": 24,
+        "right": 0,
+        "ms": 3.4065709999999854
+      },
+      "centred": {
+        "count": 24,
+        "right": 24,
+        "ms": 3.4065709999999854
+      },
+      "exact": {
+        "count": 0,
+        "right": 0,
+        "ms": 3.9421669999999835,
+        "score": 24,
+        "patterns": 5
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 20,
+      "index": {
+        "count": 3,
+        "right": 3,
+        "ms": 0.022022999999990134
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.008262999999999465
+      },
+      "twoPoint": {
+        "count": 20,
+        "right": 20,
+        "ms": 0.13237900000001446
+      },
+      "centred": {
+        "count": 20,
+        "right": 20,
+        "ms": 0.13237900000001446
+      },
+      "exact": {
+        "count": 20,
+        "right": 20,
+        "ms": 0.8920839999999544,
+        "score": 20,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 26,
+      "index": {
+        "count": 1,
+        "right": 1,
+        "ms": 0.014240999999969972
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.009393999999986136
+      },
+      "twoPoint": {
+        "count": 25,
+        "right": 25,
+        "ms": 0.304349000000002
+      },
+      "centred": {
+        "count": 25,
+        "right": 25,
+        "ms": 0.304349000000002
+      },
+      "exact": {
+        "count": 26,
+        "right": 26,
+        "ms": 1.7149630000000116,
+        "score": 26,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": true,
+      "truth": 19,
+      "index": {
+        "count": 1,
+        "right": 0,
+        "ms": 0.015172000000006847
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.008623000000000047
+      },
+      "twoPoint": {
+        "count": 19,
+        "right": 0,
+        "ms": 0.8009870000000205
+      },
+      "centred": {
+        "count": 19,
+        "right": 19,
+        "ms": 0.8009870000000205
+      },
+      "exact": {
+        "count": 0,
+        "right": 0,
+        "ms": 2.8317049999999995,
+        "score": 19,
+        "patterns": 5
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 22,
+      "index": {
+        "count": 2,
+        "right": 2,
+        "ms": 0.017016000000012355
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.0086329999999748
+      },
+      "twoPoint": {
+        "count": 22,
+        "right": 22,
+        "ms": 0.20253500000001168
+      },
+      "centred": {
+        "count": 22,
+        "right": 22,
+        "ms": 0.20253500000001168
+      },
+      "exact": {
+        "count": 22,
+        "right": 22,
+        "ms": 1.281870999999967,
+        "score": 22,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 21,
+      "index": {
+        "count": 4,
+        "right": 4,
+        "ms": 0.014731999999980872
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.01292999999998301
+      },
+      "twoPoint": {
+        "count": 21,
+        "right": 21,
+        "ms": 0.3234780000000228
+      },
+      "centred": {
+        "count": 21,
+        "right": 21,
+        "ms": 0.3234780000000228
+      },
+      "exact": {
+        "count": 21,
+        "right": 21,
+        "ms": 1.273838000000012,
+        "score": 21,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": true,
+      "truth": 18,
+      "index": {
+        "count": 6,
+        "right": 0,
+        "ms": 0.01365099999998165
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.007490999999959058
+      },
+      "twoPoint": {
+        "count": 18,
+        "right": 0,
+        "ms": 1.2823309999999992
+      },
+      "centred": {
+        "count": 18,
+        "right": 18,
+        "ms": 1.2823309999999992
+      },
+      "exact": {
+        "count": 0,
+        "right": 0,
+        "ms": 2.3101589999999987,
+        "score": 18,
+        "patterns": 5
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 17,
+      "index": {
+        "count": 1,
+        "right": 1,
+        "ms": 0.015092999999978929
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.007291000000009262
+      },
+      "twoPoint": {
+        "count": 16,
+        "right": 16,
+        "ms": 0.12936500000000706
+      },
+      "centred": {
+        "count": 16,
+        "right": 16,
+        "ms": 0.12936500000000706
+      },
+      "exact": {
+        "count": 17,
+        "right": 17,
+        "ms": 4.206005000000005,
+        "score": 17,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 24,
+      "index": {
+        "count": 1,
+        "right": 0,
+        "ms": 0.021031999999991058
+      },
+      "nearest": {
+        "count": 1,
+        "right": 0,
+        "ms": 0.011598000000049069
+      },
+      "twoPoint": {
+        "count": 24,
+        "right": 24,
+        "ms": 0.24909600000000864
+      },
+      "centred": {
+        "count": 24,
+        "right": 24,
+        "ms": 0.24909600000000864
+      },
+      "exact": {
+        "count": 24,
+        "right": 24,
+        "ms": 1.6481820000000198,
+        "score": 24,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": true,
+      "truth": 15,
+      "index": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.0018230000000016844
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.011827999999979966
+      },
+      "twoPoint": {
+        "count": 15,
+        "right": 0,
+        "ms": 0.227012000000002
+      },
+      "centred": {
+        "count": 15,
+        "right": 15,
+        "ms": 0.227012000000002
+      },
+      "exact": {
+        "count": 0,
+        "right": 0,
+        "ms": 1.5901139999999714,
+        "score": 15,
+        "patterns": 5
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 23,
+      "index": {
+        "count": 6,
+        "right": 6,
+        "ms": 0.014982999999972435
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.007642000000032567
+      },
+      "twoPoint": {
+        "count": 23,
+        "right": 23,
+        "ms": 0.22182400000002644
+      },
+      "centred": {
+        "count": 23,
+        "right": 23,
+        "ms": 0.22182400000002644
+      },
+      "exact": {
+        "count": 23,
+        "right": 23,
+        "ms": 1.397043999999994,
+        "score": 23,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 18,
+      "index": {
+        "count": 7,
+        "right": 7,
+        "ms": 0.014270999999951073
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.0065600000000358705
+      },
+      "twoPoint": {
+        "count": 18,
+        "right": 18,
+        "ms": 0.23060700000002043
+      },
+      "centred": {
+        "count": 18,
+        "right": 18,
+        "ms": 0.23060700000002043
+      },
+      "exact": {
+        "count": 18,
+        "right": 18,
+        "ms": 0.7914420000000177,
+        "score": 18,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": true,
+      "truth": 12,
+      "index": {
+        "count": 2,
+        "right": 0,
+        "ms": 0.011627999999973326
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.006810000000029959
+      },
+      "twoPoint": {
+        "count": 11,
+        "right": 0,
+        "ms": 0.14652999999998428
+      },
+      "centred": {
+        "count": 11,
+        "right": 11,
+        "ms": 0.14652999999998428
+      },
+      "exact": {
+        "count": 0,
+        "right": 0,
+        "ms": 1.473989999999958,
+        "score": 12,
+        "patterns": 5
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 21,
+      "index": {
+        "count": 2,
+        "right": 2,
+        "ms": 0.014130999999963478
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.008251999999970394
+      },
+      "twoPoint": {
+        "count": 21,
+        "right": 21,
+        "ms": 0.2549439999999663
+      },
+      "centred": {
+        "count": 21,
+        "right": 21,
+        "ms": 0.2549439999999663
+      },
+      "exact": {
+        "count": 21,
+        "right": 21,
+        "ms": 1.1098010000000045,
+        "score": 21,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 19,
+      "index": {
+        "count": 1,
+        "right": 0,
+        "ms": 0.011777999999992517
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.007311000000015611
+      },
+      "twoPoint": {
+        "count": 19,
+        "right": 19,
+        "ms": 0.11673600000000306
+      },
+      "centred": {
+        "count": 19,
+        "right": 19,
+        "ms": 0.11673600000000306
+      },
+      "exact": {
+        "count": 19,
+        "right": 19,
+        "ms": 0.8500409999999761,
+        "score": 19,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": true,
+      "truth": 19,
+      "index": {
+        "count": 5,
+        "right": 0,
+        "ms": 0.013160000000027594
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.007892000000026655
+      },
+      "twoPoint": {
+        "count": 19,
+        "right": 0,
+        "ms": 0.6249410000000353
+      },
+      "centred": {
+        "count": 19,
+        "right": 19,
+        "ms": 0.6249410000000353
+      },
+      "exact": {
+        "count": 0,
+        "right": 0,
+        "ms": 2.6464959999999564,
+        "score": 19,
+        "patterns": 5
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 15,
+      "index": {
+        "count": 1,
+        "right": 0,
+        "ms": 0.014222000000017943
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.006468999999981406
+      },
+      "twoPoint": {
+        "count": 14,
+        "right": 14,
+        "ms": 0.07181800000000749
+      },
+      "centred": {
+        "count": 14,
+        "right": 14,
+        "ms": 0.07181800000000749
+      },
+      "exact": {
+        "count": 15,
+        "right": 15,
+        "ms": 1.2162419999999656,
+        "score": 15,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 24,
+      "index": {
+        "count": 3,
+        "right": 3,
+        "ms": 0.014492000000018379
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.008242999999993117
+      },
+      "twoPoint": {
+        "count": 24,
+        "right": 24,
+        "ms": 0.24084199999998646
+      },
+      "centred": {
+        "count": 24,
+        "right": 24,
+        "ms": 0.24084199999998646
+      },
+      "exact": {
+        "count": 24,
+        "right": 24,
+        "ms": 2.389268999999956,
+        "score": 24,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": true,
+      "truth": 19,
+      "index": {
+        "count": 1,
+        "right": 0,
+        "ms": 0.024246000000005097
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 2.4920339999999896
+      },
+      "twoPoint": {
+        "count": 19,
+        "right": 0,
+        "ms": 0.6559579999999983
+      },
+      "centred": {
+        "count": 19,
+        "right": 19,
+        "ms": 0.6559579999999983
+      },
+      "exact": {
+        "count": 0,
+        "right": 0,
+        "ms": 2.2485770000000116,
+        "score": 19,
+        "patterns": 5
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 26,
+      "index": {
+        "count": 1,
+        "right": 1,
+        "ms": 0.023754999999994197
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.21568500000000768
+      },
+      "twoPoint": {
+        "count": 26,
+        "right": 26,
+        "ms": 0.48383900000004587
+      },
+      "centred": {
+        "count": 26,
+        "right": 26,
+        "ms": 0.48383900000004587
+      },
+      "exact": {
+        "count": 26,
+        "right": 26,
+        "ms": 1.5510659999999916,
+        "score": 26,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 26,
+      "index": {
+        "count": 5,
+        "right": 5,
+        "ms": 0.01926900000000842
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.010275000000035561
+      },
+      "twoPoint": {
+        "count": 26,
+        "right": 26,
+        "ms": 0.5771100000000047
+      },
+      "centred": {
+        "count": 26,
+        "right": 26,
+        "ms": 0.5771100000000047
+      },
+      "exact": {
+        "count": 26,
+        "right": 26,
+        "ms": 2.24008299999997,
+        "score": 26,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": true,
+      "truth": 25,
+      "index": {
+        "count": 4,
+        "right": 0,
+        "ms": 0.9343580000000316
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.27281099999999014
+      },
+      "twoPoint": {
+        "count": 25,
+        "right": 0,
+        "ms": 1.6806819999999902
+      },
+      "centred": {
+        "count": 25,
+        "right": 25,
+        "ms": 1.6806819999999902
+      },
+      "exact": {
+        "count": 0,
+        "right": 0,
+        "ms": 4.400708000000009,
+        "score": 25,
+        "patterns": 5
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 18,
+      "index": {
+        "count": 2,
+        "right": 2,
+        "ms": 0.01751600000000053
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.006910000000004857
+      },
+      "twoPoint": {
+        "count": 18,
+        "right": 18,
+        "ms": 0.10345599999999422
+      },
+      "centred": {
+        "count": 18,
+        "right": 18,
+        "ms": 0.10345599999999422
+      },
+      "exact": {
+        "count": 18,
+        "right": 18,
+        "ms": 0.5513409999999794,
+        "score": 18,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 21,
+      "index": {
+        "count": 1,
+        "right": 1,
+        "ms": 0.01052500000002965
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.0068510000000401305
+      },
+      "twoPoint": {
+        "count": 21,
+        "right": 21,
+        "ms": 0.20043199999997796
+      },
+      "centred": {
+        "count": 21,
+        "right": 21,
+        "ms": 0.20043199999997796
+      },
+      "exact": {
+        "count": 21,
+        "right": 21,
+        "ms": 1.3757019999999898,
+        "score": 21,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": true,
+      "truth": 15,
+      "index": {
+        "count": 8,
+        "right": 0,
+        "ms": 0.015132999999991625
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.006680000000017117
+      },
+      "twoPoint": {
+        "count": 15,
+        "right": 0,
+        "ms": 0.38555100000002085
+      },
+      "centred": {
+        "count": 15,
+        "right": 15,
+        "ms": 0.38555100000002085
+      },
+      "exact": {
+        "count": 0,
+        "right": 0,
+        "ms": 1.4869089999999687,
+        "score": 15,
+        "patterns": 5
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 26,
+      "index": {
+        "count": 3,
+        "right": 3,
+        "ms": 0.01847800000001598
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.009784000000024662
+      },
+      "twoPoint": {
+        "count": 26,
+        "right": 26,
+        "ms": 0.3707390000000146
+      },
+      "centred": {
+        "count": 26,
+        "right": 26,
+        "ms": 0.3707390000000146
+      },
+      "exact": {
+        "count": 26,
+        "right": 26,
+        "ms": 2.5584929999999986,
+        "score": 26,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 28,
+      "index": {
+        "count": 4,
+        "right": 4,
+        "ms": 0.0172359999999685
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.010185000000035416
+      },
+      "twoPoint": {
+        "count": 26,
+        "right": 26,
+        "ms": 0.43503499999997075
+      },
+      "centred": {
+        "count": 26,
+        "right": 26,
+        "ms": 0.43503499999997075
+      },
+      "exact": {
+        "count": 28,
+        "right": 28,
+        "ms": 2.450772000000029,
+        "score": 28,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": true,
+      "truth": 16,
+      "index": {
+        "count": 1,
+        "right": 0,
+        "ms": 0.01470199999999977
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.011167000000000371
+      },
+      "twoPoint": {
+        "count": 15,
+        "right": 0,
+        "ms": 0.33444299999996474
+      },
+      "centred": {
+        "count": 15,
+        "right": 15,
+        "ms": 0.33444299999996474
+      },
+      "exact": {
+        "count": 0,
+        "right": 0,
+        "ms": 4.407207999999969,
+        "score": 16,
+        "patterns": 5
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 15,
+      "index": {
+        "count": 1,
+        "right": 0,
+        "ms": 0.01855799999998453
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.006950000000017553
+      },
+      "twoPoint": {
+        "count": 15,
+        "right": 15,
+        "ms": 0.07346100000000888
+      },
+      "centred": {
+        "count": 15,
+        "right": 15,
+        "ms": 0.07346100000000888
+      },
+      "exact": {
+        "count": 15,
+        "right": 15,
+        "ms": 0.7785730000000513,
+        "score": 15,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 25,
+      "index": {
+        "count": 2,
+        "right": 2,
+        "ms": 0.014763000000016291
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.009043000000019674
+      },
+      "twoPoint": {
+        "count": 25,
+        "right": 25,
+        "ms": 0.239420999999993
+      },
+      "centred": {
+        "count": 25,
+        "right": 25,
+        "ms": 0.239420999999993
+      },
+      "exact": {
+        "count": 25,
+        "right": 25,
+        "ms": 1.4593979999999647,
+        "score": 25,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": true,
+      "truth": 14,
+      "index": {
+        "count": 2,
+        "right": 0,
+        "ms": 0.012949999999989359
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.006850000000042655
+      },
+      "twoPoint": {
+        "count": 14,
+        "right": 0,
+        "ms": 0.3553850000000125
+      },
+      "centred": {
+        "count": 14,
+        "right": 14,
+        "ms": 0.3553850000000125
+      },
+      "exact": {
+        "count": 0,
+        "right": 0,
+        "ms": 2.060613999999987,
+        "score": 14,
+        "patterns": 5
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 18,
+      "index": {
+        "count": 1,
+        "right": 1,
+        "ms": 0.013901000000032582
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.005908999999974185
+      },
+      "twoPoint": {
+        "count": 16,
+        "right": 16,
+        "ms": 0.09101700000002211
+      },
+      "centred": {
+        "count": 16,
+        "right": 16,
+        "ms": 0.09101700000002211
+      },
+      "exact": {
+        "count": 18,
+        "right": 18,
+        "ms": 0.8689990000000307,
+        "score": 18,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 18,
+      "index": {
+        "count": 1,
+        "right": 0,
+        "ms": 0.01121699999998782
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.006900000000030104
+      },
+      "twoPoint": {
+        "count": 18,
+        "right": 18,
+        "ms": 0.286611999999991
+      },
+      "centred": {
+        "count": 18,
+        "right": 18,
+        "ms": 0.286611999999991
+      },
+      "exact": {
+        "count": 18,
+        "right": 18,
+        "ms": 1.5446560000000318,
+        "score": 18,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": true,
+      "truth": 21,
+      "index": {
+        "count": 1,
+        "right": 0,
+        "ms": 0.017024999999989632
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.008163000000024567
+      },
+      "twoPoint": {
+        "count": 21,
+        "right": 0,
+        "ms": 0.6359569999999621
+      },
+      "centred": {
+        "count": 21,
+        "right": 21,
+        "ms": 0.6359569999999621
+      },
+      "exact": {
+        "count": 0,
+        "right": 0,
+        "ms": 2.798095000000046,
+        "score": 21,
+        "patterns": 5
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 17,
+      "index": {
+        "count": 2,
+        "right": 2,
+        "ms": 0.01400100000000748
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.006599999999991724
+      },
+      "twoPoint": {
+        "count": 15,
+        "right": 15,
+        "ms": 0.09044599999998582
+      },
+      "centred": {
+        "count": 15,
+        "right": 15,
+        "ms": 0.09044599999998582
+      },
+      "exact": {
+        "count": 17,
+        "right": 17,
+        "ms": 0.7276859999999488,
+        "score": 17,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 25,
+      "index": {
+        "count": 3,
+        "right": 3,
+        "ms": 0.01432199999999284
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.008612999999968451
+      },
+      "twoPoint": {
+        "count": 25,
+        "right": 25,
+        "ms": 0.40935699999999997
+      },
+      "centred": {
+        "count": 25,
+        "right": 25,
+        "ms": 0.40935699999999997
+      },
+      "exact": {
+        "count": 25,
+        "right": 25,
+        "ms": 1.7687239999999633,
+        "score": 25,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": true,
+      "truth": 14,
+      "index": {
+        "count": 9,
+        "right": 0,
+        "ms": 0.014852000000018961
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.005878999999993084
+      },
+      "twoPoint": {
+        "count": 14,
+        "right": 0,
+        "ms": 0.34769399999998996
+      },
+      "centred": {
+        "count": 14,
+        "right": 14,
+        "ms": 0.34769399999998996
+      },
+      "exact": {
+        "count": 0,
+        "right": 0,
+        "ms": 13.406492000000014,
+        "score": 14,
+        "patterns": 5
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 23,
+      "index": {
+        "count": 1,
+        "right": 0,
+        "ms": 0.01939900000002126
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.008222000000046137
+      },
+      "twoPoint": {
+        "count": 23,
+        "right": 23,
+        "ms": 0.19862000000000535
+      },
+      "centred": {
+        "count": 23,
+        "right": 23,
+        "ms": 0.19862000000000535
+      },
+      "exact": {
+        "count": 23,
+        "right": 23,
+        "ms": 1.3755620000000022,
+        "score": 23,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 22,
+      "index": {
+        "count": 1,
+        "right": 0,
+        "ms": 0.015812999999980093
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.008803000000000338
+      },
+      "twoPoint": {
+        "count": 20,
+        "right": 20,
+        "ms": 0.2097760000000335
+      },
+      "centred": {
+        "count": 20,
+        "right": 20,
+        "ms": 0.2097760000000335
+      },
+      "exact": {
+        "count": 22,
+        "right": 22,
+        "ms": 8.764039000000025,
+        "score": 22,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": true,
+      "truth": 16,
+      "index": {
+        "count": 7,
+        "right": 0,
+        "ms": 0.019159000000001924
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.00676000000004251
+      },
+      "twoPoint": {
+        "count": 15,
+        "right": 0,
+        "ms": 0.23275100000000748
+      },
+      "centred": {
+        "count": 15,
+        "right": 15,
+        "ms": 0.23275100000000748
+      },
+      "exact": {
+        "count": 0,
+        "right": 0,
+        "ms": 1.3912659999999732,
+        "score": 16,
+        "patterns": 5
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 24,
+      "index": {
+        "count": 1,
+        "right": 0,
+        "ms": 0.01432199999999284
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.008113000000037118
+      },
+      "twoPoint": {
+        "count": 24,
+        "right": 24,
+        "ms": 0.21584499999994478
+      },
+      "centred": {
+        "count": 24,
+        "right": 24,
+        "ms": 0.21584499999994478
+      },
+      "exact": {
+        "count": 24,
+        "right": 24,
+        "ms": 1.5570650000000228,
+        "score": 24,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 21,
+      "index": {
+        "count": 2,
+        "right": 2,
+        "ms": 0.015543999999977132
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.008792999999968742
+      },
+      "twoPoint": {
+        "count": 20,
+        "right": 20,
+        "ms": 0.22889400000002524
+      },
+      "centred": {
+        "count": 20,
+        "right": 20,
+        "ms": 0.22889400000002524
+      },
+      "exact": {
+        "count": 21,
+        "right": 21,
+        "ms": 1.3764430000000516,
+        "score": 21,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": true,
+      "truth": 11,
+      "index": {
+        "count": 2,
+        "right": 0,
+        "ms": 0.010977000000025328
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.005437999999969634
+      },
+      "twoPoint": {
+        "count": 10,
+        "right": 0,
+        "ms": 0.10018999999999778
+      },
+      "centred": {
+        "count": 10,
+        "right": 10,
+        "ms": 0.10018999999999778
+      },
+      "exact": {
+        "count": 0,
+        "right": 0,
+        "ms": 7.027764999999988,
+        "score": 11,
+        "patterns": 5
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 23,
+      "index": {
+        "count": 1,
+        "right": 1,
+        "ms": 0.01921900000002097
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.008562999999981002
+      },
+      "twoPoint": {
+        "count": 23,
+        "right": 23,
+        "ms": 0.2417939999999703
+      },
+      "centred": {
+        "count": 23,
+        "right": 23,
+        "ms": 0.2417939999999703
+      },
+      "exact": {
+        "count": 23,
+        "right": 23,
+        "ms": 1.4230339999999728,
+        "score": 23,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 16,
+      "index": {
+        "count": 2,
+        "right": 2,
+        "ms": 0.013379999999983738
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.006500000000016826
+      },
+      "twoPoint": {
+        "count": 16,
+        "right": 16,
+        "ms": 0.09935899999999265
+      },
+      "centred": {
+        "count": 16,
+        "right": 16,
+        "ms": 0.09935899999999265
+      },
+      "exact": {
+        "count": 16,
+        "right": 16,
+        "ms": 1.0597659999999678,
+        "score": 16,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": true,
+      "truth": 17,
+      "index": {
+        "count": 1,
+        "right": 0,
+        "ms": 0.013580000000047221
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.0069010000000275795
+      },
+      "twoPoint": {
+        "count": 17,
+        "right": 0,
+        "ms": 0.3684650000000147
+      },
+      "centred": {
+        "count": 17,
+        "right": 17,
+        "ms": 0.3684650000000147
+      },
+      "exact": {
+        "count": 0,
+        "right": 0,
+        "ms": 8.445429999999988,
+        "score": 17,
+        "patterns": 5
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 21,
+      "index": {
+        "count": 1,
+        "right": 1,
+        "ms": 0.02276399999999512
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.008543000000031498
+      },
+      "twoPoint": {
+        "count": 21,
+        "right": 21,
+        "ms": 0.21478400000000875
+      },
+      "centred": {
+        "count": 21,
+        "right": 21,
+        "ms": 0.21478400000000875
+      },
+      "exact": {
+        "count": 21,
+        "right": 21,
+        "ms": 1.4318470000000048,
+        "score": 21,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 27,
+      "index": {
+        "count": 2,
+        "right": 2,
+        "ms": 0.01744599999994989
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.020060000000000855
+      },
+      "twoPoint": {
+        "count": 27,
+        "right": 27,
+        "ms": 0.3882449999999835
+      },
+      "centred": {
+        "count": 27,
+        "right": 27,
+        "ms": 0.3882449999999835
+      },
+      "exact": {
+        "count": 27,
+        "right": 27,
+        "ms": 2.805234999999982,
+        "score": 27,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": true,
+      "truth": 19,
+      "index": {
+        "count": 3,
+        "right": 0,
+        "ms": 0.018888000000004013
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.009003000000006978
+      },
+      "twoPoint": {
+        "count": 19,
+        "right": 0,
+        "ms": 3.030163000000016
+      },
+      "centred": {
+        "count": 19,
+        "right": 19,
+        "ms": 3.030163000000016
+      },
+      "exact": {
+        "count": 0,
+        "right": 0,
+        "ms": 7.998546999999974,
+        "score": 19,
+        "patterns": 5
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 15,
+      "index": {
+        "count": 2,
+        "right": 2,
+        "ms": 0.017516999999998006
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.006769999999960419
+      },
+      "twoPoint": {
+        "count": 15,
+        "right": 15,
+        "ms": 0.08975499999996828
+      },
+      "centred": {
+        "count": 15,
+        "right": 15,
+        "ms": 0.08975499999996828
+      },
+      "exact": {
+        "count": 15,
+        "right": 15,
+        "ms": 0.5789019999999709,
+        "score": 15,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 18,
+      "index": {
+        "count": 3,
+        "right": 3,
+        "ms": 0.012147999999967851
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.006669999999985521
+      },
+      "twoPoint": {
+        "count": 18,
+        "right": 18,
+        "ms": 0.3975590000000011
+      },
+      "centred": {
+        "count": 18,
+        "right": 18,
+        "ms": 0.3975590000000011
+      },
+      "exact": {
+        "count": 18,
+        "right": 18,
+        "ms": 1.1812989999999672,
+        "score": 18,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": true,
+      "truth": 23,
+      "index": {
+        "count": 6,
+        "right": 0,
+        "ms": 0.01563400000003412
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.00908300000003237
+      },
+      "twoPoint": {
+        "count": 20,
+        "right": 0,
+        "ms": 0.9596859999999765
+      },
+      "centred": {
+        "count": 20,
+        "right": 20,
+        "ms": 0.9596859999999765
+      },
+      "exact": {
+        "count": 0,
+        "right": 0,
+        "ms": 6.653580999999974,
+        "score": 23,
+        "patterns": 5
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 20,
+      "index": {
+        "count": 1,
+        "right": 0,
+        "ms": 0.020089999999981956
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.012588999999991302
+      },
+      "twoPoint": {
+        "count": 20,
+        "right": 20,
+        "ms": 0.2659100000000194
+      },
+      "centred": {
+        "count": 20,
+        "right": 20,
+        "ms": 0.2659100000000194
+      },
+      "exact": {
+        "count": 20,
+        "right": 20,
+        "ms": 3.887004000000047,
+        "score": 20,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 26,
+      "index": {
+        "count": 3,
+        "right": 3,
+        "ms": 0.02147199999996019
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.009474000000011529
+      },
+      "twoPoint": {
+        "count": 25,
+        "right": 25,
+        "ms": 0.3211539999999786
+      },
+      "centred": {
+        "count": 25,
+        "right": 25,
+        "ms": 0.3211539999999786
+      },
+      "exact": {
+        "count": 26,
+        "right": 26,
+        "ms": 4.594740999999999,
+        "score": 26,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": true,
+      "truth": 22,
+      "index": {
+        "count": 1,
+        "right": 0,
+        "ms": 0.30534000000000106
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.010706999999968048
+      },
+      "twoPoint": {
+        "count": 22,
+        "right": 0,
+        "ms": 0.7075659999999857
+      },
+      "centred": {
+        "count": 22,
+        "right": 22,
+        "ms": 0.7075659999999857
+      },
+      "exact": {
+        "count": 0,
+        "right": 0,
+        "ms": 3.8584410000000275,
+        "score": 22,
+        "patterns": 5
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 17,
+      "index": {
+        "count": 3,
+        "right": 3,
+        "ms": 0.01795700000002398
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.006799999999998363
+      },
+      "twoPoint": {
+        "count": 16,
+        "right": 16,
+        "ms": 0.1053389999999581
+      },
+      "centred": {
+        "count": 16,
+        "right": 16,
+        "ms": 0.1053389999999581
+      },
+      "exact": {
+        "count": 17,
+        "right": 17,
+        "ms": 1.2281299999999646,
+        "score": 17,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 24,
+      "index": {
+        "count": 1,
+        "right": 0,
+        "ms": 0.014882999999997537
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.008482000000014978
+      },
+      "twoPoint": {
+        "count": 24,
+        "right": 24,
+        "ms": 0.7159790000000044
+      },
+      "centred": {
+        "count": 24,
+        "right": 24,
+        "ms": 0.7159790000000044
+      },
+      "exact": {
+        "count": 24,
+        "right": 24,
+        "ms": 1.5053570000000036,
+        "score": 24,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": true,
+      "truth": 21,
+      "index": {
+        "count": 1,
+        "right": 0,
+        "ms": 0.014861999999993714
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.009122999999988224
+      },
+      "twoPoint": {
+        "count": 21,
+        "right": 0,
+        "ms": 1.0525350000000344
+      },
+      "centred": {
+        "count": 21,
+        "right": 21,
+        "ms": 1.0525350000000344
+      },
+      "exact": {
+        "count": 0,
+        "right": 0,
+        "ms": 2.9923369999999636,
+        "score": 21,
+        "patterns": 5
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 25,
+      "index": {
+        "count": 11,
+        "right": 11,
+        "ms": 0.0594000000000392
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.008972999999969034
+      },
+      "twoPoint": {
+        "count": 24,
+        "right": 24,
+        "ms": 0.25186000000002196
+      },
+      "centred": {
+        "count": 24,
+        "right": 24,
+        "ms": 0.25186000000002196
+      },
+      "exact": {
+        "count": 25,
+        "right": 25,
+        "ms": 1.6438059999999837,
+        "score": 25,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 18,
+      "index": {
+        "count": 4,
+        "right": 4,
+        "ms": 0.01782700000001114
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.08287500000000136
+      },
+      "twoPoint": {
+        "count": 18,
+        "right": 18,
+        "ms": 0.27939100000003236
+      },
+      "centred": {
+        "count": 18,
+        "right": 18,
+        "ms": 0.27939100000003236
+      },
+      "exact": {
+        "count": 18,
+        "right": 18,
+        "ms": 0.7541760000000295,
+        "score": 18,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": true,
+      "truth": 16,
+      "index": {
+        "count": 1,
+        "right": 0,
+        "ms": 0.012307999999961794
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.006860000000017408
+      },
+      "twoPoint": {
+        "count": 16,
+        "right": 0,
+        "ms": 0.2853799999999751
+      },
+      "centred": {
+        "count": 16,
+        "right": 16,
+        "ms": 0.2853799999999751
+      },
+      "exact": {
+        "count": 0,
+        "right": 0,
+        "ms": 1.8146330000000148,
+        "score": 16,
+        "patterns": 5
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 19,
+      "index": {
+        "count": 2,
+        "right": 2,
+        "ms": 0.011126999999987675
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.006849999999985812
+      },
+      "twoPoint": {
+        "count": 17,
+        "right": 17,
+        "ms": 0.11645600000002787
+      },
+      "centred": {
+        "count": 17,
+        "right": 17,
+        "ms": 0.11645600000002787
+      },
+      "exact": {
+        "count": 19,
+        "right": 19,
+        "ms": 0.7809560000000033,
+        "score": 19,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 19,
+      "index": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.0020230000000083237
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.009163999999998396
+      },
+      "twoPoint": {
+        "count": 19,
+        "right": 19,
+        "ms": 0.12447700000001305
+      },
+      "centred": {
+        "count": 19,
+        "right": 19,
+        "ms": 0.12447700000001305
+      },
+      "exact": {
+        "count": 19,
+        "right": 19,
+        "ms": 0.7046410000000378,
+        "score": 19,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": true,
+      "truth": 18,
+      "index": {
+        "count": 2,
+        "right": 0,
+        "ms": 0.010244999999997617
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.03269900000003645
+      },
+      "twoPoint": {
+        "count": 18,
+        "right": 0,
+        "ms": 0.5159469999999828
+      },
+      "centred": {
+        "count": 18,
+        "right": 18,
+        "ms": 0.5159469999999828
+      },
+      "exact": {
+        "count": 0,
+        "right": 0,
+        "ms": 1.86647099999999,
+        "score": 18,
+        "patterns": 5
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 23,
+      "index": {
+        "count": 4,
+        "right": 4,
+        "ms": 0.013370000000008986
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.008072999999967578
+      },
+      "twoPoint": {
+        "count": 23,
+        "right": 23,
+        "ms": 0.20783299999993687
+      },
+      "centred": {
+        "count": 23,
+        "right": 23,
+        "ms": 0.20783299999993687
+      },
+      "exact": {
+        "count": 23,
+        "right": 23,
+        "ms": 1.2212089999999307,
+        "score": 23,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 16,
+      "index": {
+        "count": 2,
+        "right": 2,
+        "ms": 0.3353550000000496
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.010595999999964079
+      },
+      "twoPoint": {
+        "count": 16,
+        "right": 16,
+        "ms": 0.2387899999999945
+      },
+      "centred": {
+        "count": 16,
+        "right": 16,
+        "ms": 0.2387899999999945
+      },
+      "exact": {
+        "count": 16,
+        "right": 16,
+        "ms": 0.6709500000000617,
+        "score": 16,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": true,
+      "truth": 19,
+      "index": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.0015519999999469292
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.008962999999994281
+      },
+      "twoPoint": {
+        "count": 19,
+        "right": 0,
+        "ms": 0.5706000000000131
+      },
+      "centred": {
+        "count": 19,
+        "right": 19,
+        "ms": 0.5706000000000131
+      },
+      "exact": {
+        "count": 0,
+        "right": 0,
+        "ms": 2.056277000000023,
+        "score": 19,
+        "patterns": 5
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 25,
+      "index": {
+        "count": 10,
+        "right": 10,
+        "ms": 0.4753359999999702
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.013379999999983738
+      },
+      "twoPoint": {
+        "count": 25,
+        "right": 25,
+        "ms": 0.4622959999999239
+      },
+      "centred": {
+        "count": 25,
+        "right": 25,
+        "ms": 0.4622959999999239
+      },
+      "exact": {
+        "count": 25,
+        "right": 25,
+        "ms": 1.8042370000000574,
+        "score": 25,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 20,
+      "index": {
+        "count": 1,
+        "right": 1,
+        "ms": 0.012518999999997504
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.007381000000009408
+      },
+      "twoPoint": {
+        "count": 20,
+        "right": 20,
+        "ms": 0.19159799999999905
+      },
+      "centred": {
+        "count": 20,
+        "right": 20,
+        "ms": 0.19159799999999905
+      },
+      "exact": {
+        "count": 20,
+        "right": 20,
+        "ms": 0.9416680000000497,
+        "score": 20,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": true,
+      "truth": 23,
+      "index": {
+        "count": 2,
+        "right": 0,
+        "ms": 0.010986000000002605
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.007872000000020307
+      },
+      "twoPoint": {
+        "count": 23,
+        "right": 0,
+        "ms": 0.7360079999999698
+      },
+      "centred": {
+        "count": 23,
+        "right": 23,
+        "ms": 0.7360079999999698
+      },
+      "exact": {
+        "count": 0,
+        "right": 0,
+        "ms": 3.3856889999999566,
+        "score": 23,
+        "patterns": 5
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 18,
+      "index": {
+        "count": 1,
+        "right": 1,
+        "ms": 0.015051999999968757
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.007471000000009553
+      },
+      "twoPoint": {
+        "count": 16,
+        "right": 16,
+        "ms": 0.3207230000000436
+      },
+      "centred": {
+        "count": 16,
+        "right": 16,
+        "ms": 0.3207230000000436
+      },
+      "exact": {
+        "count": 18,
+        "right": 18,
+        "ms": 0.6794529999999668,
+        "score": 18,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 20,
+      "index": {
+        "count": 2,
+        "right": 2,
+        "ms": 0.010256000000026688
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.007300999999984015
+      },
+      "twoPoint": {
+        "count": 20,
+        "right": 20,
+        "ms": 0.13125700000000506
+      },
+      "centred": {
+        "count": 20,
+        "right": 20,
+        "ms": 0.13125700000000506
+      },
+      "exact": {
+        "count": 20,
+        "right": 20,
+        "ms": 0.8149270000000115,
+        "score": 20,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": true,
+      "truth": 19,
+      "index": {
+        "count": 9,
+        "right": 0,
+        "ms": 0.011477000000013504
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.0075010000000474975
+      },
+      "twoPoint": {
+        "count": 19,
+        "right": 0,
+        "ms": 0.5537140000000136
+      },
+      "centred": {
+        "count": 19,
+        "right": 19,
+        "ms": 0.5537140000000136
+      },
+      "exact": {
+        "count": 0,
+        "right": 0,
+        "ms": 2.1721719999999323,
+        "score": 19,
+        "patterns": 5
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 21,
+      "index": {
+        "count": 3,
+        "right": 3,
+        "ms": 0.014010999999982232
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.007632000000057815
+      },
+      "twoPoint": {
+        "count": 21,
+        "right": 21,
+        "ms": 0.16780200000005152
+      },
+      "centred": {
+        "count": 21,
+        "right": 21,
+        "ms": 0.16780200000005152
+      },
+      "exact": {
+        "count": 21,
+        "right": 21,
+        "ms": 1.6038049999999657,
+        "score": 21,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 28,
+      "index": {
+        "count": 9,
+        "right": 9,
+        "ms": 0.013460000000009131
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.01620500000001357
+      },
+      "twoPoint": {
+        "count": 28,
+        "right": 28,
+        "ms": 0.5618359999999711
+      },
+      "centred": {
+        "count": 28,
+        "right": 28,
+        "ms": 0.5618359999999711
+      },
+      "exact": {
+        "count": 28,
+        "right": 28,
+        "ms": 2.3454229999999825,
+        "score": 28,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": true,
+      "truth": 15,
+      "index": {
+        "count": 5,
+        "right": 0,
+        "ms": 0.012298999999984517
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.006250000000022737
+      },
+      "twoPoint": {
+        "count": 15,
+        "right": 0,
+        "ms": 0.21536400000002232
+      },
+      "centred": {
+        "count": 15,
+        "right": 15,
+        "ms": 0.21536400000002232
+      },
+      "exact": {
+        "count": 0,
+        "right": 0,
+        "ms": 1.8075129999999717,
+        "score": 15,
+        "patterns": 5
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 26,
+      "index": {
+        "count": 2,
+        "right": 2,
+        "ms": 0.014151000000083513
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.008082000000058542
+      },
+      "twoPoint": {
+        "count": 26,
+        "right": 26,
+        "ms": 0.26437799999996514
+      },
+      "centred": {
+        "count": 26,
+        "right": 26,
+        "ms": 0.26437799999996514
+      },
+      "exact": {
+        "count": 26,
+        "right": 26,
+        "ms": 1.7387789999999086,
+        "score": 26,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 27,
+      "index": {
+        "count": 10,
+        "right": 10,
+        "ms": 0.014762000000018816
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.010416000000077474
+      },
+      "twoPoint": {
+        "count": 26,
+        "right": 26,
+        "ms": 0.32443899999998393
+      },
+      "centred": {
+        "count": 26,
+        "right": 26,
+        "ms": 0.32443899999998393
+      },
+      "exact": {
+        "count": 27,
+        "right": 27,
+        "ms": 2.1022369999999455,
+        "score": 27,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": true,
+      "truth": 25,
+      "index": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.0021729999999706706
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.012719000000060987
+      },
+      "twoPoint": {
+        "count": 25,
+        "right": 0,
+        "ms": 1.1515450000000556
+      },
+      "centred": {
+        "count": 25,
+        "right": 25,
+        "ms": 1.1515450000000556
+      },
+      "exact": {
+        "count": 0,
+        "right": 0,
+        "ms": 3.505800000000022,
+        "score": 25,
+        "patterns": 5
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 19,
+      "index": {
+        "count": 1,
+        "right": 1,
+        "ms": 0.014611999999942782
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.007330999999908272
+      },
+      "twoPoint": {
+        "count": 19,
+        "right": 19,
+        "ms": 0.135024000000044
+      },
+      "centred": {
+        "count": 19,
+        "right": 19,
+        "ms": 0.135024000000044
+      },
+      "exact": {
+        "count": 19,
+        "right": 19,
+        "ms": 0.9681889999999385,
+        "score": 19,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 18,
+      "index": {
+        "count": 5,
+        "right": 5,
+        "ms": 0.011607000000026346
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.007581999999956679
+      },
+      "twoPoint": {
+        "count": 18,
+        "right": 18,
+        "ms": 0.13073700000006738
+      },
+      "centred": {
+        "count": 18,
+        "right": 18,
+        "ms": 0.13073700000006738
+      },
+      "exact": {
+        "count": 18,
+        "right": 18,
+        "ms": 1.0723449999999275,
+        "score": 18,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": true,
+      "truth": 15,
+      "index": {
+        "count": 3,
+        "right": 0,
+        "ms": 0.01084600000001501
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.006979999999998654
+      },
+      "twoPoint": {
+        "count": 15,
+        "right": 0,
+        "ms": 0.2750750000000153
+      },
+      "centred": {
+        "count": 15,
+        "right": 15,
+        "ms": 0.2750750000000153
+      },
+      "exact": {
+        "count": 0,
+        "right": 0,
+        "ms": 1.2629030000000512,
+        "score": 15,
+        "patterns": 5
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 24,
+      "index": {
+        "count": 8,
+        "right": 8,
+        "ms": 0.012658999999985099
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.008303000000069005
+      },
+      "twoPoint": {
+        "count": 24,
+        "right": 24,
+        "ms": 0.39528599999994185
+      },
+      "centred": {
+        "count": 24,
+        "right": 24,
+        "ms": 0.39528599999994185
+      },
+      "exact": {
+        "count": 24,
+        "right": 24,
+        "ms": 1.5399989999999661,
+        "score": 24,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 20,
+      "index": {
+        "count": 2,
+        "right": 2,
+        "ms": 0.011468000000036227
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.00784200000009605
+      },
+      "twoPoint": {
+        "count": 20,
+        "right": 20,
+        "ms": 0.18595000000004802
+      },
+      "centred": {
+        "count": 20,
+        "right": 20,
+        "ms": 0.18595000000004802
+      },
+      "exact": {
+        "count": 20,
+        "right": 20,
+        "ms": 1.2742789999999786,
+        "score": 20,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": true,
+      "truth": 14,
+      "index": {
+        "count": 8,
+        "right": 0,
+        "ms": 0.010945999999989908
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.006759999999985666
+      },
+      "twoPoint": {
+        "count": 14,
+        "right": 0,
+        "ms": 0.20366599999999835
+      },
+      "centred": {
+        "count": 14,
+        "right": 14,
+        "ms": 0.20366599999999835
+      },
+      "exact": {
+        "count": 0,
+        "right": 0,
+        "ms": 1.2233120000000781,
+        "score": 14,
+        "patterns": 5
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 22,
+      "index": {
+        "count": 1,
+        "right": 0,
+        "ms": 0.00983500000006643
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.007101000000034219
+      },
+      "twoPoint": {
+        "count": 22,
+        "right": 22,
+        "ms": 0.14634000000000924
+      },
+      "centred": {
+        "count": 22,
+        "right": 22,
+        "ms": 0.14634000000000924
+      },
+      "exact": {
+        "count": 22,
+        "right": 22,
+        "ms": 1.2369429999999966,
+        "score": 22,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 27,
+      "index": {
+        "count": 3,
+        "right": 3,
+        "ms": 0.012288000000012289
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.014722000000006119
+      },
+      "twoPoint": {
+        "count": 27,
+        "right": 27,
+        "ms": 0.346492000000012
+      },
+      "centred": {
+        "count": 27,
+        "right": 27,
+        "ms": 0.346492000000012
+      },
+      "exact": {
+        "count": 27,
+        "right": 27,
+        "ms": 2.0982899999999063,
+        "score": 27,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": true,
+      "truth": 23,
+      "index": {
+        "count": 2,
+        "right": 0,
+        "ms": 0.012618999999972402
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.009294000000068081
+      },
+      "twoPoint": {
+        "count": 23,
+        "right": 0,
+        "ms": 1.2002180000000635
+      },
+      "centred": {
+        "count": 23,
+        "right": 23,
+        "ms": 1.2002180000000635
+      },
+      "exact": {
+        "count": 0,
+        "right": 0,
+        "ms": 2.834047999999939,
+        "score": 23,
+        "patterns": 5
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 21,
+      "index": {
+        "count": 2,
+        "right": 2,
+        "ms": 0.013430000000084874
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.007530999999971755
+      },
+      "twoPoint": {
+        "count": 21,
+        "right": 21,
+        "ms": 0.1463810000000194
+      },
+      "centred": {
+        "count": 21,
+        "right": 21,
+        "ms": 0.1463810000000194
+      },
+      "exact": {
+        "count": 21,
+        "right": 21,
+        "ms": 2.3922640000000683,
+        "score": 21,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 20,
+      "index": {
+        "count": 2,
+        "right": 2,
+        "ms": 0.01423099999999522
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.006679999999960273
+      },
+      "twoPoint": {
+        "count": 20,
+        "right": 20,
+        "ms": 0.2099269999999933
+      },
+      "centred": {
+        "count": 20,
+        "right": 20,
+        "ms": 0.2099269999999933
+      },
+      "exact": {
+        "count": 20,
+        "right": 20,
+        "ms": 0.857721999999967,
+        "score": 20,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": true,
+      "truth": 23,
+      "index": {
+        "count": 1,
+        "right": 0,
+        "ms": 0.015373000000067805
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.015063000000054672
+      },
+      "twoPoint": {
+        "count": 23,
+        "right": 0,
+        "ms": 1.2413000000000238
+      },
+      "centred": {
+        "count": 23,
+        "right": 23,
+        "ms": 1.2413000000000238
+      },
+      "exact": {
+        "count": 0,
+        "right": 0,
+        "ms": 15.935670999999957,
+        "score": 23,
+        "patterns": 5
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 19,
+      "index": {
+        "count": 6,
+        "right": 6,
+        "ms": 0.06532800000002226
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.03825800000004165
+      },
+      "twoPoint": {
+        "count": 18,
+        "right": 18,
+        "ms": 0.819494000000077
+      },
+      "centred": {
+        "count": 18,
+        "right": 18,
+        "ms": 0.819494000000077
+      },
+      "exact": {
+        "count": 19,
+        "right": 19,
+        "ms": 2.962131999999997,
+        "score": 19,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 16,
+      "index": {
+        "count": 1,
+        "right": 0,
+        "ms": 0.01338999999995849
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.006628999999975349
+      },
+      "twoPoint": {
+        "count": 16,
+        "right": 16,
+        "ms": 0.09793799999999919
+      },
+      "centred": {
+        "count": 16,
+        "right": 16,
+        "ms": 0.09793799999999919
+      },
+      "exact": {
+        "count": 16,
+        "right": 16,
+        "ms": 0.5849909999999454,
+        "score": 16,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": true,
+      "truth": 14,
+      "index": {
+        "count": 9,
+        "right": 0,
+        "ms": 0.00784200000009605
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.005147999999962849
+      },
+      "twoPoint": {
+        "count": 14,
+        "right": 0,
+        "ms": 0.1748729999999341
+      },
+      "centred": {
+        "count": 14,
+        "right": 14,
+        "ms": 0.1748729999999341
+      },
+      "exact": {
+        "count": 0,
+        "right": 0,
+        "ms": 1.2433529999999564,
+        "score": 14,
+        "patterns": 5
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 21,
+      "index": {
+        "count": 3,
+        "right": 3,
+        "ms": 0.014571999999930085
+      },
+      "nearest": {
+        "count": 1,
+        "right": 0,
+        "ms": 0.007931999999982509
+      },
+      "twoPoint": {
+        "count": 21,
+        "right": 21,
+        "ms": 0.2056400000000167
+      },
+      "centred": {
+        "count": 21,
+        "right": 21,
+        "ms": 0.2056400000000167
+      },
+      "exact": {
+        "count": 21,
+        "right": 21,
+        "ms": 1.3889319999999543,
+        "score": 21,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 18,
+      "index": {
+        "count": 1,
+        "right": 1,
+        "ms": 0.012649000000010346
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.007621000000085587
+      },
+      "twoPoint": {
+        "count": 18,
+        "right": 18,
+        "ms": 0.1296750000000202
+      },
+      "centred": {
+        "count": 18,
+        "right": 18,
+        "ms": 0.1296750000000202
+      },
+      "exact": {
+        "count": 18,
+        "right": 18,
+        "ms": 0.9051240000000007,
+        "score": 18,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": true,
+      "truth": 21,
+      "index": {
+        "count": 1,
+        "right": 0,
+        "ms": 0.010745999999926426
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.007902000000058251
+      },
+      "twoPoint": {
+        "count": 21,
+        "right": 0,
+        "ms": 0.5826869999999644
+      },
+      "centred": {
+        "count": 21,
+        "right": 21,
+        "ms": 0.5826869999999644
+      },
+      "exact": {
+        "count": 0,
+        "right": 0,
+        "ms": 2.6587140000000318,
+        "score": 21,
+        "patterns": 5
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 20,
+      "index": {
+        "count": 1,
+        "right": 1,
+        "ms": 0.01260899999999765
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.04114199999992252
+      },
+      "twoPoint": {
+        "count": 20,
+        "right": 20,
+        "ms": 0.14705100000003313
+      },
+      "centred": {
+        "count": 20,
+        "right": 20,
+        "ms": 0.14705100000003313
+      },
+      "exact": {
+        "count": 20,
+        "right": 20,
+        "ms": 0.737651000000028,
+        "score": 20,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 22,
+      "index": {
+        "count": 1,
+        "right": 0,
+        "ms": 0.009073000000057618
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.0070200000000113505
+      },
+      "twoPoint": {
+        "count": 21,
+        "right": 21,
+        "ms": 0.18200400000000627
+      },
+      "centred": {
+        "count": 21,
+        "right": 21,
+        "ms": 0.18200400000000627
+      },
+      "exact": {
+        "count": 22,
+        "right": 22,
+        "ms": 1.7742319999999836,
+        "score": 22,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": true,
+      "truth": 14,
+      "index": {
+        "count": 1,
+        "right": 0,
+        "ms": 0.011717999999973472
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.006420000000048276
+      },
+      "twoPoint": {
+        "count": 14,
+        "right": 0,
+        "ms": 0.19848899999999503
+      },
+      "centred": {
+        "count": 14,
+        "right": 14,
+        "ms": 0.19848899999999503
+      },
+      "exact": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.992315000000076,
+        "score": 14,
+        "patterns": 5
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 23,
+      "index": {
+        "count": 2,
+        "right": 2,
+        "ms": 0.0111259999999902
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.008512999999993554
+      },
+      "twoPoint": {
+        "count": 23,
+        "right": 23,
+        "ms": 0.3431869999999435
+      },
+      "centred": {
+        "count": 23,
+        "right": 23,
+        "ms": 0.3431869999999435
+      },
+      "exact": {
+        "count": 23,
+        "right": 23,
+        "ms": 1.7943420000000287,
+        "score": 23,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 23,
+      "index": {
+        "count": 2,
+        "right": 2,
+        "ms": 0.011768000000074608
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.007371000000034655
+      },
+      "twoPoint": {
+        "count": 23,
+        "right": 23,
+        "ms": 0.19902000000001863
+      },
+      "centred": {
+        "count": 23,
+        "right": 23,
+        "ms": 0.19902000000001863
+      },
+      "exact": {
+        "count": 23,
+        "right": 23,
+        "ms": 1.504636000000005,
+        "score": 23,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": true,
+      "truth": 17,
+      "index": {
+        "count": 2,
+        "right": 0,
+        "ms": 0.010956000000078348
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.007471000000009553
+      },
+      "twoPoint": {
+        "count": 17,
+        "right": 0,
+        "ms": 0.340453000000025
+      },
+      "centred": {
+        "count": 17,
+        "right": 17,
+        "ms": 0.340453000000025
+      },
+      "exact": {
+        "count": 0,
+        "right": 0,
+        "ms": 1.719049000000041,
+        "score": 17,
+        "patterns": 5
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 22,
+      "index": {
+        "count": 5,
+        "right": 5,
+        "ms": 0.011467000000038752
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.007430999999996857
+      },
+      "twoPoint": {
+        "count": 22,
+        "right": 22,
+        "ms": 0.43148999999993976
+      },
+      "centred": {
+        "count": 22,
+        "right": 22,
+        "ms": 0.43148999999993976
+      },
+      "exact": {
+        "count": 22,
+        "right": 22,
+        "ms": 1.0361609999999928,
+        "score": 22,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 18,
+      "index": {
+        "count": 1,
+        "right": 1,
+        "ms": 0.009584000000018023
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.006841000000008535
+      },
+      "twoPoint": {
+        "count": 17,
+        "right": 17,
+        "ms": 0.14995599999997467
+      },
+      "centred": {
+        "count": 17,
+        "right": 17,
+        "ms": 0.14995599999997467
+      },
+      "exact": {
+        "count": 18,
+        "right": 18,
+        "ms": 0.5917210000000068,
+        "score": 18,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": true,
+      "truth": 18,
+      "index": {
+        "count": 1,
+        "right": 0,
+        "ms": 0.01950899999997091
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.09748700000000099
+      },
+      "twoPoint": {
+        "count": 17,
+        "right": 0,
+        "ms": 0.5600140000000238
+      },
+      "centred": {
+        "count": 17,
+        "right": 17,
+        "ms": 0.5600140000000238
+      },
+      "exact": {
+        "count": 0,
+        "right": 0,
+        "ms": 1.443173999999999,
+        "score": 18,
+        "patterns": 5
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 17,
+      "index": {
+        "count": 1,
+        "right": 1,
+        "ms": 0.009193999999979496
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.007270999999946071
+      },
+      "twoPoint": {
+        "count": 17,
+        "right": 17,
+        "ms": 0.14527899999995952
+      },
+      "centred": {
+        "count": 17,
+        "right": 17,
+        "ms": 0.14527899999995952
+      },
+      "exact": {
+        "count": 17,
+        "right": 17,
+        "ms": 1.2012600000000475,
+        "score": 17,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 19,
+      "index": {
+        "count": 3,
+        "right": 3,
+        "ms": 0.010595999999964079
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.006629999999972824
+      },
+      "twoPoint": {
+        "count": 18,
+        "right": 18,
+        "ms": 0.11664500000006228
+      },
+      "centred": {
+        "count": 18,
+        "right": 18,
+        "ms": 0.11664500000006228
+      },
+      "exact": {
+        "count": 19,
+        "right": 19,
+        "ms": 0.7448120000000245,
+        "score": 19,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": true,
+      "truth": 20,
+      "index": {
+        "count": 2,
+        "right": 0,
+        "ms": 0.009964999999965585
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.007480999999984306
+      },
+      "twoPoint": {
+        "count": 20,
+        "right": 0,
+        "ms": 0.586063000000081
+      },
+      "centred": {
+        "count": 20,
+        "right": 20,
+        "ms": 0.586063000000081
+      },
+      "exact": {
+        "count": 0,
+        "right": 0,
+        "ms": 2.3975110000000086,
+        "score": 20,
+        "patterns": 5
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 20,
+      "index": {
+        "count": 4,
+        "right": 4,
+        "ms": 0.013269999999920401
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.007461000000034801
+      },
+      "twoPoint": {
+        "count": 20,
+        "right": 20,
+        "ms": 0.15512300000000323
+      },
+      "centred": {
+        "count": 20,
+        "right": 20,
+        "ms": 0.15512300000000323
+      },
+      "exact": {
+        "count": 20,
+        "right": 20,
+        "ms": 1.185516000000007,
+        "score": 20,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 19,
+      "index": {
+        "count": 1,
+        "right": 1,
+        "ms": 0.010365999999976339
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.0069200000000364525
+      },
+      "twoPoint": {
+        "count": 19,
+        "right": 19,
+        "ms": 0.15968999999995503
+      },
+      "centred": {
+        "count": 19,
+        "right": 19,
+        "ms": 0.15968999999995503
+      },
+      "exact": {
+        "count": 19,
+        "right": 19,
+        "ms": 1.1117940000000317,
+        "score": 19,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": true,
+      "truth": 21,
+      "index": {
+        "count": 1,
+        "right": 0,
+        "ms": 0.010235999999963497
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.0077519999999822176
+      },
+      "twoPoint": {
+        "count": 21,
+        "right": 0,
+        "ms": 0.7023279999999659
+      },
+      "centred": {
+        "count": 21,
+        "right": 21,
+        "ms": 0.7023279999999659
+      },
+      "exact": {
+        "count": 0,
+        "right": 0,
+        "ms": 2.219912999999906,
+        "score": 21,
+        "patterns": 5
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 17,
+      "index": {
+        "count": 5,
+        "right": 5,
+        "ms": 0.011086999999974978
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.006099999999946704
+      },
+      "twoPoint": {
+        "count": 17,
+        "right": 17,
+        "ms": 0.1257699999999886
+      },
+      "centred": {
+        "count": 17,
+        "right": 17,
+        "ms": 0.1257699999999886
+      },
+      "exact": {
+        "count": 17,
+        "right": 17,
+        "ms": 0.7296089999999822,
+        "score": 17,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 22,
+      "index": {
+        "count": 1,
+        "right": 0,
+        "ms": 0.010835999999926571
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.007532000000082917
+      },
+      "twoPoint": {
+        "count": 22,
+        "right": 22,
+        "ms": 0.29587599999990744
+      },
+      "centred": {
+        "count": 22,
+        "right": 22,
+        "ms": 0.29587599999990744
+      },
+      "exact": {
+        "count": 22,
+        "right": 22,
+        "ms": 1.399817999999982,
+        "score": 22,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": true,
+      "truth": 19,
+      "index": {
+        "count": 6,
+        "right": 0,
+        "ms": 0.011577999999985877
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.007922000000007756
+      },
+      "twoPoint": {
+        "count": 19,
+        "right": 0,
+        "ms": 0.5150360000000092
+      },
+      "centred": {
+        "count": 19,
+        "right": 19,
+        "ms": 0.5150360000000092
+      },
+      "exact": {
+        "count": 0,
+        "right": 0,
+        "ms": 2.257380000000012,
+        "score": 19,
+        "patterns": 5
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 24,
+      "index": {
+        "count": 3,
+        "right": 3,
+        "ms": 0.015632999999979802
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.008943999999928565
+      },
+      "twoPoint": {
+        "count": 23,
+        "right": 23,
+        "ms": 0.3102769999999282
+      },
+      "centred": {
+        "count": 23,
+        "right": 23,
+        "ms": 0.3102769999999282
+      },
+      "exact": {
+        "count": 24,
+        "right": 24,
+        "ms": 1.8257999999999583,
+        "score": 24,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 15,
+      "index": {
+        "count": 3,
+        "right": 3,
+        "ms": 0.012388999999984662
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.006529999999997926
+      },
+      "twoPoint": {
+        "count": 12,
+        "right": 12,
+        "ms": 0.06778200000007928
+      },
+      "centred": {
+        "count": 12,
+        "right": 12,
+        "ms": 0.06778200000007928
+      },
+      "exact": {
+        "count": 15,
+        "right": 15,
+        "ms": 0.3732829999999012,
+        "score": 15,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": true,
+      "truth": 23,
+      "index": {
+        "count": 7,
+        "right": 0,
+        "ms": 0.010134999999991123
+      },
+      "nearest": {
+        "count": 13,
+        "right": 13,
+        "ms": 0.009174000000029991
+      },
+      "twoPoint": {
+        "count": 23,
+        "right": 0,
+        "ms": 0.7925440000000208
+      },
+      "centred": {
+        "count": 23,
+        "right": 23,
+        "ms": 0.7925440000000208
+      },
+      "exact": {
+        "count": 0,
+        "right": 0,
+        "ms": 3.618659999999977,
+        "score": 23,
+        "patterns": 5
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 19,
+      "index": {
+        "count": 3,
+        "right": 3,
+        "ms": 0.014200999999957276
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.007551000000034946
+      },
+      "twoPoint": {
+        "count": 18,
+        "right": 18,
+        "ms": 0.14681100000007063
+      },
+      "centred": {
+        "count": 18,
+        "right": 18,
+        "ms": 0.14681100000007063
+      },
+      "exact": {
+        "count": 19,
+        "right": 19,
+        "ms": 0.90806699999996,
+        "score": 19,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 21,
+      "index": {
+        "count": 2,
+        "right": 2,
+        "ms": 0.01331999999990785
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.008262000000058833
+      },
+      "twoPoint": {
+        "count": 20,
+        "right": 20,
+        "ms": 0.19598499999995056
+      },
+      "centred": {
+        "count": 20,
+        "right": 20,
+        "ms": 0.19598499999995056
+      },
+      "exact": {
+        "count": 21,
+        "right": 21,
+        "ms": 1.2739090000000033,
+        "score": 21,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": true,
+      "truth": 23,
+      "index": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.0014119999999593347
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.011437000000000808
+      },
+      "twoPoint": {
+        "count": 23,
+        "right": 0,
+        "ms": 0.8267749999999978
+      },
+      "centred": {
+        "count": 23,
+        "right": 23,
+        "ms": 0.8267749999999978
+      },
+      "exact": {
+        "count": 0,
+        "right": 0,
+        "ms": 2.9055170000000317,
+        "score": 23,
+        "patterns": 5
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 26,
+      "index": {
+        "count": 4,
+        "right": 4,
+        "ms": 0.020319999999969696
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.3350149999999985
+      },
+      "twoPoint": {
+        "count": 26,
+        "right": 26,
+        "ms": 0.25283999999999196
+      },
+      "centred": {
+        "count": 26,
+        "right": 26,
+        "ms": 0.25283999999999196
+      },
+      "exact": {
+        "count": 26,
+        "right": 26,
+        "ms": 1.6737210000000005,
+        "score": 26,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 17,
+      "index": {
+        "count": 1,
+        "right": 0,
+        "ms": 0.011316999999962718
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.007661999999982072
+      },
+      "twoPoint": {
+        "count": 17,
+        "right": 17,
+        "ms": 0.1420140000000174
+      },
+      "centred": {
+        "count": 17,
+        "right": 17,
+        "ms": 0.1420140000000174
+      },
+      "exact": {
+        "count": 17,
+        "right": 17,
+        "ms": 0.6232889999999998,
+        "score": 17,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": true,
+      "truth": 17,
+      "index": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.001772999999957392
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.00926399999991645
+      },
+      "twoPoint": {
+        "count": 17,
+        "right": 0,
+        "ms": 0.38843500000007225
+      },
+      "centred": {
+        "count": 17,
+        "right": 17,
+        "ms": 0.38843500000007225
+      },
+      "exact": {
+        "count": 0,
+        "right": 0,
+        "ms": 1.7710480000000643,
+        "score": 17,
+        "patterns": 5
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 15,
+      "index": {
+        "count": 5,
+        "right": 5,
+        "ms": 0.010044999999990978
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.006148999999936677
+      },
+      "twoPoint": {
+        "count": 14,
+        "right": 14,
+        "ms": 0.38159399999995003
+      },
+      "centred": {
+        "count": 14,
+        "right": 14,
+        "ms": 0.38159399999995003
+      },
+      "exact": {
+        "count": 15,
+        "right": 15,
+        "ms": 0.5066930000000411,
+        "score": 15,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 16,
+      "index": {
+        "count": 1,
+        "right": 1,
+        "ms": 0.007962000000020453
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.00599899999997433
+      },
+      "twoPoint": {
+        "count": 16,
+        "right": 16,
+        "ms": 0.11827800000003208
+      },
+      "centred": {
+        "count": 16,
+        "right": 16,
+        "ms": 0.11827800000003208
+      },
+      "exact": {
+        "count": 16,
+        "right": 16,
+        "ms": 0.738332000000014,
+        "score": 16,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": true,
+      "truth": 22,
+      "index": {
+        "count": 10,
+        "right": 0,
+        "ms": 0.012119000000097913
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.008242000000109329
+      },
+      "twoPoint": {
+        "count": 22,
+        "right": 0,
+        "ms": 0.7703099999999949
+      },
+      "centred": {
+        "count": 22,
+        "right": 22,
+        "ms": 0.7703099999999949
+      },
+      "exact": {
+        "count": 0,
+        "right": 0,
+        "ms": 2.9319659999999885,
+        "score": 22,
+        "patterns": 5
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 18,
+      "index": {
+        "count": 3,
+        "right": 3,
+        "ms": 0.02217299999995248
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.017365999999924497
+      },
+      "twoPoint": {
+        "count": 17,
+        "right": 17,
+        "ms": 0.1635559999999714
+      },
+      "centred": {
+        "count": 17,
+        "right": 17,
+        "ms": 0.1635559999999714
+      },
+      "exact": {
+        "count": 18,
+        "right": 18,
+        "ms": 0.6678350000000819,
+        "score": 18,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 29,
+      "index": {
+        "count": 4,
+        "right": 4,
+        "ms": 0.012278000000037537
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.008422999999993408
+      },
+      "twoPoint": {
+        "count": 29,
+        "right": 29,
+        "ms": 0.6455219999999144
+      },
+      "centred": {
+        "count": 29,
+        "right": 29,
+        "ms": 0.6455219999999144
+      },
+      "exact": {
+        "count": 29,
+        "right": 29,
+        "ms": 1.915634999999952,
+        "score": 29,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": true,
+      "truth": 17,
+      "index": {
+        "count": 1,
+        "right": 0,
+        "ms": 0.013830999999981941
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.007942000000070948
+      },
+      "twoPoint": {
+        "count": 16,
+        "right": 0,
+        "ms": 0.41066799999998693
+      },
+      "centred": {
+        "count": 16,
+        "right": 16,
+        "ms": 0.41066799999998693
+      },
+      "exact": {
+        "count": 0,
+        "right": 0,
+        "ms": 1.9355149999998957,
+        "score": 17,
+        "patterns": 5
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 22,
+      "index": {
+        "count": 4,
+        "right": 4,
+        "ms": 0.017836999999985892
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.012680000000045766
+      },
+      "twoPoint": {
+        "count": 22,
+        "right": 22,
+        "ms": 0.29252999999994245
+      },
+      "centred": {
+        "count": 22,
+        "right": 22,
+        "ms": 0.29252999999994245
+      },
+      "exact": {
+        "count": 22,
+        "right": 22,
+        "ms": 1.4586570000000165,
+        "score": 22,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 26,
+      "index": {
+        "count": 2,
+        "right": 2,
+        "ms": 0.012578999999959706
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.008953999999903317
+      },
+      "twoPoint": {
+        "count": 26,
+        "right": 26,
+        "ms": 0.414525000000026
+      },
+      "centred": {
+        "count": 26,
+        "right": 26,
+        "ms": 0.414525000000026
+      },
+      "exact": {
+        "count": 26,
+        "right": 26,
+        "ms": 1.804208000000017,
+        "score": 26,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": true,
+      "truth": 15,
+      "index": {
+        "count": 4,
+        "right": 0,
+        "ms": 0.011877000000026783
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.006529999999997926
+      },
+      "twoPoint": {
+        "count": 15,
+        "right": 0,
+        "ms": 0.5218459999999823
+      },
+      "centred": {
+        "count": 15,
+        "right": 15,
+        "ms": 0.5218459999999823
+      },
+      "exact": {
+        "count": 0,
+        "right": 0,
+        "ms": 1.538206999999943,
+        "score": 15,
+        "patterns": 5
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 28,
+      "index": {
+        "count": 10,
+        "right": 10,
+        "ms": 0.01589400000000296
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.010044999999990978
+      },
+      "twoPoint": {
+        "count": 28,
+        "right": 28,
+        "ms": 0.39648699999997916
+      },
+      "centred": {
+        "count": 28,
+        "right": 28,
+        "ms": 0.39648699999997916
+      },
+      "exact": {
+        "count": 28,
+        "right": 28,
+        "ms": 3.132056999999918,
+        "score": 28,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 18,
+      "index": {
+        "count": 3,
+        "right": 3,
+        "ms": 0.4651010000000042
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.007570999999984451
+      },
+      "twoPoint": {
+        "count": 18,
+        "right": 18,
+        "ms": 0.1264209999999366
+      },
+      "centred": {
+        "count": 18,
+        "right": 18,
+        "ms": 0.1264209999999366
+      },
+      "exact": {
+        "count": 18,
+        "right": 18,
+        "ms": 1.4350109999999177,
+        "score": 18,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": true,
+      "truth": 18,
+      "index": {
+        "count": 3,
+        "right": 0,
+        "ms": 0.011918000000036955
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.008403000000043903
+      },
+      "twoPoint": {
+        "count": 18,
+        "right": 0,
+        "ms": 2.5447530000000143
+      },
+      "centred": {
+        "count": 18,
+        "right": 18,
+        "ms": 2.5447530000000143
+      },
+      "exact": {
+        "count": 0,
+        "right": 0,
+        "ms": 2.276809000000071,
+        "score": 18,
+        "patterns": 5
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 26,
+      "index": {
+        "count": 1,
+        "right": 0,
+        "ms": 0.013689999999996871
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.009123999999928856
+      },
+      "twoPoint": {
+        "count": 26,
+        "right": 26,
+        "ms": 0.31575600000007853
+      },
+      "centred": {
+        "count": 26,
+        "right": 26,
+        "ms": 0.31575600000007853
+      },
+      "exact": {
+        "count": 26,
+        "right": 26,
+        "ms": 1.5583670000000893,
+        "score": 26,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 21,
+      "index": {
+        "count": 1,
+        "right": 0,
+        "ms": 0.01144699999997556
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.014470999999957712
+      },
+      "twoPoint": {
+        "count": 21,
+        "right": 21,
+        "ms": 0.1896759999999631
+      },
+      "centred": {
+        "count": 21,
+        "right": 21,
+        "ms": 0.1896759999999631
+      },
+      "exact": {
+        "count": 21,
+        "right": 21,
+        "ms": 1.8290440000000672,
+        "score": 21,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": true,
+      "truth": 20,
+      "index": {
+        "count": 3,
+        "right": 0,
+        "ms": 0.012979000000086671
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.007592000000045118
+      },
+      "twoPoint": {
+        "count": 20,
+        "right": 0,
+        "ms": 0.549959000000058
+      },
+      "centred": {
+        "count": 20,
+        "right": 20,
+        "ms": 0.549959000000058
+      },
+      "exact": {
+        "count": 0,
+        "right": 0,
+        "ms": 2.384161000000063,
+        "score": 20,
+        "patterns": 5
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 20,
+      "index": {
+        "count": 5,
+        "right": 5,
+        "ms": 0.01259899999990921
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.007180999999945925
+      },
+      "twoPoint": {
+        "count": 20,
+        "right": 20,
+        "ms": 0.1801820000000589
+      },
+      "centred": {
+        "count": 20,
+        "right": 20,
+        "ms": 0.1801820000000589
+      },
+      "exact": {
+        "count": 20,
+        "right": 20,
+        "ms": 1.2029720000000452,
+        "score": 20,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 19,
+      "index": {
+        "count": 1,
+        "right": 0,
+        "ms": 0.010415999999963788
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.006799999999998363
+      },
+      "twoPoint": {
+        "count": 19,
+        "right": 19,
+        "ms": 0.12407699999994293
+      },
+      "centred": {
+        "count": 19,
+        "right": 19,
+        "ms": 0.12407699999994293
+      },
+      "exact": {
+        "count": 19,
+        "right": 19,
+        "ms": 2.7354800000000523,
+        "score": 19,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": true,
+      "truth": 12,
+      "index": {
+        "count": 1,
+        "right": 0,
+        "ms": 0.011026000000015301
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.005126999999902182
+      },
+      "twoPoint": {
+        "count": 11,
+        "right": 0,
+        "ms": 0.1270919999999478
+      },
+      "centred": {
+        "count": 11,
+        "right": 11,
+        "ms": 0.1270919999999478
+      },
+      "exact": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.963100000000054,
+        "score": 12,
+        "patterns": 5
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 27,
+      "index": {
+        "count": 4,
+        "right": 4,
+        "ms": 0.011958000000049651
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.008953000000019529
+      },
+      "twoPoint": {
+        "count": 27,
+        "right": 27,
+        "ms": 0.3912889999999152
+      },
+      "centred": {
+        "count": 27,
+        "right": 27,
+        "ms": 0.3912889999999152
+      },
+      "exact": {
+        "count": 27,
+        "right": 27,
+        "ms": 1.9267919999999776,
+        "score": 27,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 23,
+      "index": {
+        "count": 3,
+        "right": 3,
+        "ms": 0.011918000000036955
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.0076219999999693755
+      },
+      "twoPoint": {
+        "count": 23,
+        "right": 23,
+        "ms": 0.21681599999999435
+      },
+      "centred": {
+        "count": 23,
+        "right": 23,
+        "ms": 0.21681599999999435
+      },
+      "exact": {
+        "count": 23,
+        "right": 23,
+        "ms": 1.0724250000000666,
+        "score": 23,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": true,
+      "truth": 20,
+      "index": {
+        "count": 2,
+        "right": 0,
+        "ms": 0.011726999999950749
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.007661999999982072
+      },
+      "twoPoint": {
+        "count": 20,
+        "right": 0,
+        "ms": 1.121138999999971
+      },
+      "centred": {
+        "count": 20,
+        "right": 20,
+        "ms": 1.121138999999971
+      },
+      "exact": {
+        "count": 0,
+        "right": 0,
+        "ms": 2.6849640000000363,
+        "score": 20,
+        "patterns": 5
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 18,
+      "index": {
+        "count": 2,
+        "right": 2,
+        "ms": 0.012968999999998232
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.0069109999999454885
+      },
+      "twoPoint": {
+        "count": 18,
+        "right": 18,
+        "ms": 0.3676229999999805
+      },
+      "centred": {
+        "count": 18,
+        "right": 18,
+        "ms": 0.3676229999999805
+      },
+      "exact": {
+        "count": 18,
+        "right": 18,
+        "ms": 1.0112930000000233,
+        "score": 18,
+        "patterns": 1
+      }
+    },
+    {
+      "periodic": false,
+      "truth": 22,
+      "index": {
+        "count": 2,
+        "right": 2,
+        "ms": 0.012559000000010201
+      },
+      "nearest": {
+        "count": 0,
+        "right": 0,
+        "ms": 0.007491999999956533
+      },
+      "twoPoint": {
+        "count": 22,
+        "right": 22,
+        "ms": 0.20764300000007552
+      },
+      "centred": {
+        "count": 22,
+        "right": 22,
+        "ms": 0.20764300000007552
+      },
+      "exact": {
+        "count": 22,
+        "right": 22,
+        "ms": 0.9858950000000277,
+        "score": 22,
+        "patterns": 1
+      }
+    }
+  ],
+  "examples": [
+    {
+      "i": 0,
+      "p": {
+        "a": [
+          200000,
+          400000,
+          600000,
+          800000,
+          1000000,
+          1200000,
+          1400000,
+          1600000,
+          1800000,
+          2000000,
+          2200000,
+          2400000,
+          2600000,
+          2800000,
+          3000000,
+          3200000,
+          3400000,
+          3600000,
+          3800000,
+          4000000
+        ],
+        "b": [
+          641996,
+          842046,
+          1241991,
+          1442044,
+          1642038,
+          1842031,
+          2042035,
+          2242061,
+          2272152,
+          2442015,
+          2642031,
+          2664063,
+          2841982,
+          3042013,
+          3441982,
+          3485025,
+          3641984
+        ],
+        "offset": [
+          -370000,
+          500000
+        ],
+        "ppm": 150,
+        "tol": 52,
+        "query": 2200000
+      },
+      "truth": [
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          7,
+          4
+        ],
+        [
+          8,
+          5
+        ],
+        [
+          9,
+          6
+        ],
+        [
+          10,
+          7
+        ],
+        [
+          11,
+          9
+        ],
+        [
+          12,
+          10
+        ],
+        [
+          13,
+          12
+        ],
+        [
+          14,
+          13
+        ],
+        [
+          16,
+          14
+        ],
+        [
+          17,
+          16
+        ]
+      ]
+    },
+    {
+      "i": 1,
+      "p": {
+        "a": [
+          132013,
+          415263,
+          705822,
+          997645,
+          1106534,
+          1380488,
+          1673236,
+          1835741,
+          1944195,
+          2048627,
+          2212925,
+          2431693,
+          2593486,
+          2723352,
+          3022087,
+          3250942,
+          3500914,
+          3788468,
+          4067023,
+          4363960,
+          4515950,
+          4805107,
+          4973315,
+          5163931,
+          5410000,
+          5516108,
+          5634318,
+          5847472,
+          6139849
+        ],
+        "b": [
+          205419,
+          221809,
+          488623,
+          779142,
+          1070904,
+          1179836,
+          1212666,
+          1746451,
+          1770691,
+          2017355,
+          2121824,
+          2145896,
+          2286090,
+          2504813,
+          2666669,
+          3095205,
+          3324079,
+          3573975,
+          3861475,
+          4140038,
+          4436964,
+          4588977,
+          4627437,
+          4878054,
+          5046232,
+          5589002,
+          5707207,
+          5920317
+        ],
+        "offset": [
+          -370000,
+          500000
+        ],
+        "ppm": 150,
+        "tol": 52,
+        "query": 2212925
+      },
+      "truth": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          10,
+          12
+        ],
+        [
+          11,
+          13
+        ],
+        [
+          12,
+          14
+        ],
+        [
+          14,
+          15
+        ],
+        [
+          15,
+          16
+        ],
+        [
+          16,
+          17
+        ],
+        [
+          17,
+          18
+        ],
+        [
+          18,
+          19
+        ],
+        [
+          19,
+          20
+        ],
+        [
+          20,
+          21
+        ],
+        [
+          21,
+          23
+        ],
+        [
+          22,
+          24
+        ],
+        [
+          25,
+          25
+        ],
+        [
+          26,
+          26
+        ],
+        [
+          27,
+          27
+        ]
+      ]
+    },
+    {
+      "i": 2,
+      "p": {
+        "a": [
+          186375,
+          305379,
+          578801,
+          808210,
+          1023198,
+          1127825,
+          1399737,
+          1596807,
+          1704625,
+          1984397,
+          2149119,
+          2390769,
+          2552198,
+          2698314,
+          2987168,
+          3091590,
+          3299447,
+          3423372,
+          3592825,
+          3769623,
+          3956417,
+          4115561,
+          4321316,
+          4457738,
+          4616325,
+          4777484,
+          5033156,
+          5198655,
+          5384838
+        ],
+        "b": [
+          269396,
+          388444,
+          415048,
+          661884,
+          891297,
+          1106291,
+          1210890,
+          1482774,
+          1527062,
+          1679939,
+          1787707,
+          2232220,
+          2473884,
+          2635332,
+          2781400,
+          3070297,
+          3174781,
+          3382622,
+          3506559,
+          3675974,
+          3694052,
+          3852798,
+          4039612,
+          4083505,
+          4540941,
+          4860680,
+          5116371,
+          5281900,
+          5297174
+        ],
+        "offset": [
+          -370000,
+          500000
+        ],
+        "ppm": 150,
+        "tol": 52,
+        "query": 2149119
+      },
+      "truth": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          9
+        ],
+        [
+          8,
+          10
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          13,
+          14
+        ],
+        [
+          14,
+          15
+        ],
+        [
+          15,
+          16
+        ],
+        [
+          16,
+          17
+        ],
+        [
+          17,
+          18
+        ],
+        [
+          18,
+          19
+        ],
+        [
+          19,
+          21
+        ],
+        [
+          20,
+          22
+        ],
+        [
+          23,
+          24
+        ],
+        [
+          25,
+          25
+        ],
+        [
+          26,
+          26
+        ],
+        [
+          27,
+          27
+        ]
+      ]
+    },
+    {
+      "i": 3,
+      "p": {
+        "a": [
+          200000,
+          400000,
+          600000,
+          800000,
+          1000000,
+          1200000,
+          1400000,
+          1600000,
+          1800000,
+          2000000,
+          2200000,
+          2400000,
+          2600000,
+          2800000,
+          3000000,
+          3200000,
+          3400000,
+          3600000,
+          3800000,
+          4000000,
+          4200000,
+          4400000,
+          4600000,
+          4800000,
+          5000000,
+          5200000,
+          5400000,
+          5600000,
+          5800000
+        ],
+        "b": [
+          672910,
+          872953,
+          1072960,
+          1272914,
+          1472955,
+          1672937,
+          2072902,
+          2272858,
+          2472811,
+          2672798,
+          3072835,
+          3116839,
+          3272766,
+          3672829,
+          3872800,
+          4072809,
+          4095005,
+          4272776,
+          5072760,
+          5272668,
+          5472714
+        ],
+        "offset": [
+          -370000,
+          500000
+        ],
+        "ppm": 150,
+        "tol": 52,
+        "query": 2200000
+      },
+      "truth": [
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          7,
+          5
+        ],
+        [
+          9,
+          6
+        ],
+        [
+          10,
+          7
+        ],
+        [
+          11,
+          8
+        ],
+        [
+          12,
+          9
+        ],
+        [
+          14,
+          10
+        ],
+        [
+          15,
+          12
+        ],
+        [
+          17,
+          13
+        ],
+        [
+          18,
+          14
+        ],
+        [
+          19,
+          15
+        ],
+        [
+          20,
+          17
+        ],
+        [
+          24,
+          18
+        ],
+        [
+          25,
+          19
+        ],
+        [
+          26,
+          20
+        ]
+      ]
+    },
+    {
+      "i": 4,
+      "p": {
+        "a": [
+          287906,
+          549822,
+          846007,
+          1032988,
+          1242298,
+          1410673,
+          1546130,
+          1690930,
+          1810448,
+          2017224,
+          2278064,
+          2444133,
+          2565232,
+          2791864,
+          2929534,
+          3173704,
+          3386442,
+          3661412,
+          3784981,
+          3977101,
+          4084509,
+          4335884,
+          4563618,
+          4845711,
+          4985515,
+          5208890,
+          5363686,
+          5648026,
+          5914191,
+          6157010
+        ],
+        "b": [
+          345663,
+          375895,
+          607558,
+          630368,
+          903741,
+          920203,
+          1090742,
+          1300062,
+          1468415,
+          1496118,
+          1748664,
+          1868139,
+          2074977,
+          2335749,
+          2849518,
+          2987247,
+          3231403,
+          3444064,
+          3719045,
+          3842578,
+          4034785,
+          4142180,
+          4167282,
+          4393526,
+          4621266,
+          5043159,
+          5266438,
+          5283957,
+          5421255,
+          5705554,
+          6214606
+        ],
+        "offset": [
+          -370000,
+          500000
+        ],
+        "ppm": 150,
+        "tol": 52,
+        "query": 2278064
+      },
+      "truth": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          7,
+          10
+        ],
+        [
+          8,
+          11
+        ],
+        [
+          9,
+          12
+        ],
+        [
+          10,
+          13
+        ],
+        [
+          13,
+          14
+        ],
+        [
+          14,
+          15
+        ],
+        [
+          15,
+          16
+        ],
+        [
+          16,
+          17
+        ],
+        [
+          17,
+          18
+        ],
+        [
+          18,
+          19
+        ],
+        [
+          19,
+          20
+        ],
+        [
+          20,
+          21
+        ],
+        [
+          21,
+          23
+        ],
+        [
+          22,
+          24
+        ],
+        [
+          24,
+          25
+        ],
+        [
+          25,
+          26
+        ],
+        [
+          26,
+          28
+        ],
+        [
+          27,
+          29
+        ],
+        [
+          29,
+          30
+        ]
+      ]
+    },
+    {
+      "i": 9,
+      "p": {
+        "a": [
+          200000,
+          400000,
+          600000,
+          800000,
+          1000000,
+          1200000,
+          1400000,
+          1600000,
+          1800000,
+          2000000,
+          2200000,
+          2400000,
+          2600000,
+          2800000,
+          3000000,
+          3200000,
+          3400000,
+          3600000,
+          3800000,
+          4000000,
+          4200000,
+          4400000,
+          4600000,
+          4800000,
+          5000000,
+          5200000,
+          5400000,
+          5600000,
+          5800000,
+          6000000,
+          6200000
+        ],
+        "b": [
+          672489,
+          711762,
+          872420,
+          1272411,
+          1472343,
+          2072322,
+          2872289,
+          2890738,
+          3272277,
+          3291485,
+          3472254,
+          3672198,
+          4072157,
+          4101525,
+          4272144,
+          4472145,
+          4672082,
+          4872110,
+          5072085,
+          5472018,
+          5507125,
+          5671958
+        ],
+        "offset": [
+          -370000,
+          500000
+        ],
+        "ppm": 150,
+        "tol": 52,
+        "query": 2200000
+      },
+      "truth": [
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          9,
+          5
+        ],
+        [
+          13,
+          6
+        ],
+        [
+          15,
+          8
+        ],
+        [
+          16,
+          10
+        ],
+        [
+          17,
+          11
+        ],
+        [
+          19,
+          12
+        ],
+        [
+          20,
+          14
+        ],
+        [
+          21,
+          15
+        ],
+        [
+          22,
+          16
+        ],
+        [
+          23,
+          17
+        ],
+        [
+          24,
+          18
+        ],
+        [
+          26,
+          19
+        ],
+        [
+          27,
+          21
+        ]
+      ]
+    },
+    {
+      "i": 12,
+      "p": {
+        "a": [
+          200000,
+          400000,
+          600000,
+          800000,
+          1000000,
+          1200000,
+          1400000,
+          1600000,
+          1800000,
+          2000000,
+          2200000,
+          2400000,
+          2600000,
+          2800000,
+          3000000,
+          3200000,
+          3400000,
+          3600000,
+          3800000,
+          4000000,
+          4200000,
+          4400000
+        ],
+        "b": [
+          874414,
+          1074371,
+          1274393,
+          1474463,
+          1674379,
+          2074499,
+          2274440,
+          2474465,
+          3274495,
+          3474520,
+          3674569,
+          3874557,
+          4074577
+        ],
+        "offset": [
+          -370000,
+          500000
+        ],
+        "ppm": 150,
+        "tol": 52,
+        "query": 2200000
+      },
+      "truth": [
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          7,
+          4
+        ],
+        [
+          9,
+          5
+        ],
+        [
+          10,
+          6
+        ],
+        [
+          11,
+          7
+        ],
+        [
+          15,
+          8
+        ],
+        [
+          16,
+          9
+        ],
+        [
+          17,
+          10
+        ],
+        [
+          18,
+          11
+        ],
+        [
+          19,
+          12
+        ]
+      ]
+    },
+    {
+      "i": 14,
+      "p": {
+        "a": [
+          169540,
+          283272,
+          482303,
+          778078,
+          971760,
+          1092556,
+          1310758,
+          1587455,
+          1711006,
+          1863843,
+          2049134,
+          2294683,
+          2559017,
+          2662056,
+          2771082,
+          2964811,
+          3144278,
+          3431345,
+          3569770,
+          3730743,
+          3911480,
+          4019595,
+          4246803,
+          4363330,
+          4515498,
+          4676718,
+          4885287,
+          5160159
+        ],
+        "b": [
+          343266,
+          542301,
+          838007,
+          1031709,
+          1152495,
+          1370622,
+          1414857,
+          1647298,
+          1770819,
+          1923638,
+          2109006,
+          2618783,
+          2721798,
+          2830834,
+          3024560,
+          3204059,
+          3491021,
+          3629492,
+          3790480,
+          3971144,
+          4079314,
+          4306503,
+          4575090,
+          4609226,
+          4736376,
+          4944869
+        ],
+        "offset": [
+          -370000,
+          500000
+        ],
+        "ppm": 150,
+        "tol": 52,
+        "query": 2049134
+      },
+      "truth": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          7,
+          7
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          9,
+          9
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          12,
+          11
+        ],
+        [
+          13,
+          12
+        ],
+        [
+          14,
+          13
+        ],
+        [
+          15,
+          14
+        ],
+        [
+          16,
+          15
+        ],
+        [
+          17,
+          16
+        ],
+        [
+          18,
+          17
+        ],
+        [
+          19,
+          18
+        ],
+        [
+          20,
+          19
+        ],
+        [
+          21,
+          20
+        ],
+        [
+          22,
+          21
+        ],
+        [
+          24,
+          22
+        ],
+        [
+          25,
+          24
+        ],
+        [
+          26,
+          25
+        ]
+      ]
+    },
+    {
+      "i": 20,
+      "p": {
+        "a": [
+          153180,
+          360473,
+          487265,
+          756719,
+          896722,
+          1078507,
+          1206488,
+          1380862,
+          1543526,
+          1702842,
+          1949170,
+          2189836,
+          2346980,
+          2564298,
+          2690610,
+          2791925,
+          2968542,
+          3195135,
+          3430331,
+          3532638,
+          3694307,
+          3927318,
+          4146218,
+          4393933,
+          4564034,
+          4677666
+        ],
+        "b": [
+          198343,
+          405606,
+          532422,
+          941847,
+          1251540,
+          1588556,
+          1747940,
+          1994224,
+          2234856,
+          2392007,
+          2431555,
+          2735554,
+          2836921,
+          3013554,
+          3240133,
+          3475234,
+          3577525,
+          3739244,
+          3972229,
+          4191053,
+          4220031,
+          4438741,
+          4608856,
+          4722492
+        ],
+        "offset": [
+          -370000,
+          500000
+        ],
+        "ppm": 150,
+        "tol": 52,
+        "query": 1949170
+      },
+      "truth": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          8,
+          5
+        ],
+        [
+          9,
+          6
+        ],
+        [
+          10,
+          7
+        ],
+        [
+          11,
+          8
+        ],
+        [
+          12,
+          9
+        ],
+        [
+          14,
+          11
+        ],
+        [
+          15,
+          12
+        ],
+        [
+          16,
+          13
+        ],
+        [
+          17,
+          14
+        ],
+        [
+          18,
+          15
+        ],
+        [
+          19,
+          16
+        ],
+        [
+          20,
+          17
+        ],
+        [
+          21,
+          18
+        ],
+        [
+          22,
+          19
+        ],
+        [
+          23,
+          21
+        ],
+        [
+          24,
+          22
+        ],
+        [
+          25,
+          23
+        ]
+      ]
+    },
+    {
+      "i": 21,
+      "p": {
+        "a": [
+          200000,
+          400000,
+          600000,
+          800000,
+          1000000,
+          1200000,
+          1400000,
+          1600000,
+          1800000,
+          2000000,
+          2200000,
+          2400000,
+          2600000,
+          2800000,
+          3000000,
+          3200000,
+          3400000,
+          3600000,
+          3800000,
+          4000000,
+          4200000,
+          4400000,
+          4600000,
+          4800000,
+          5000000,
+          5200000,
+          5400000,
+          5600000,
+          5800000,
+          6000000,
+          6200000
+        ],
+        "b": [
+          646962,
+          846951,
+          1446945,
+          1846855,
+          2046915,
+          2246821,
+          2446807,
+          2472063,
+          2646828,
+          2691343,
+          2846831,
+          3046800,
+          3246805,
+          3446733,
+          3646736,
+          3846706,
+          4046671,
+          4246749,
+          4446666,
+          4482227,
+          4646710,
+          4682889,
+          5246676,
+          5446569,
+          5646616,
+          5846613
+        ],
+        "offset": [
+          -370000,
+          500000
+        ],
+        "ppm": 150,
+        "tol": 52,
+        "query": 2200000
+      },
+      "truth": [
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          8,
+          3
+        ],
+        [
+          9,
+          4
+        ],
+        [
+          10,
+          5
+        ],
+        [
+          11,
+          6
+        ],
+        [
+          12,
+          8
+        ],
+        [
+          13,
+          10
+        ],
+        [
+          14,
+          11
+        ],
+        [
+          15,
+          12
+        ],
+        [
+          16,
+          13
+        ],
+        [
+          17,
+          14
+        ],
+        [
+          18,
+          15
+        ],
+        [
+          19,
+          16
+        ],
+        [
+          20,
+          17
+        ],
+        [
+          21,
+          18
+        ],
+        [
+          22,
+          20
+        ],
+        [
+          25,
+          22
+        ],
+        [
+          26,
+          23
+        ],
+        [
+          27,
+          24
+        ],
+        [
+          28,
+          25
+        ]
+      ]
+    }
+  ]
+}
